@@ -1,0 +1,44 @@
+node_modules
+dist
+.DS_Store
+server/public
+vite.config.ts.*
+*.tar.gzStudySageAI.zip
+
+# Environment variables and secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+
+# API Keys and sensitive files
+cookies.txt
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Large files - videos, recordings
+*.mov
+*.mp4
+*.avi
+*.mkv
+*.webm
+attached_assets/*.mov
+attached_assets/*.mp4
+
+# Unity WebGL Build files (large)
+client/public/unity-avatar/Build/*.gz
+client/public/unity-avatar/Build/*.wasm.gz
+client/public/unity-avatar/Build/*.data.gz
+attached_assets/Build_*.zip
+
+# Large backup files
+backup/
+*.gz
+*.zip
+*.tar
+*.rar
+*.7z

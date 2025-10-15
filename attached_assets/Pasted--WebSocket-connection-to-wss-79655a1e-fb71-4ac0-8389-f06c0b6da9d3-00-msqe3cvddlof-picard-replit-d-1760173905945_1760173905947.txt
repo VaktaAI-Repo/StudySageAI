@@ -1,0 +1,1345 @@
+ WebSocket connection to 'wss://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/?token=INfy06FJqu9a' failed: 
+setupWebSocket @ client:536
+index.html:1 An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+WebGL: INVALID_ENUM: getInternalformatParameter: invalid internalformat
+WebGL: INVALID_ENUM: getInternalformatParameter: invalid internalformat
+WebGL: INVALID_ENUM: getInternalformatParameter: invalid internalformat
+WebGL: INVALID_ENUM: getInternalformatParameter: invalid internalformat
+WebGL: INVALID_ENUM: getInternalformatParameter: invalid internalformat
+WebGL: INVALID_ENUM: getInternalformatParameter: invalid internalformat
+ [Jaw] IH → -8° rotation
+
+ [Unity] [Jaw] IH → -8° rotation
+
+ [Jaw] IH → -8° rotation
+
+ [Unity] [Jaw] IH → -8° rotation
+
+ [Jaw] Er → -7° rotation
+
+ [Unity] [Jaw] Er → -7° rotation
+
+ [Jaw] W_OO → -12° rotation
+
+ [Unity] [Jaw] W_OO → -12° rotation
+
+ [Jaw] Er → -7° rotation
+
+ [Unity] [Jaw] Er → -7° rotation
+
+ [Jaw] AE → -18° rotation
+
+ [Unity] [Jaw] AE → -18° rotation
+
+ [Jaw] Er → -7° rotation
+
+ [Unity] [Jaw] Er → -7° rotation
+
+ [Jaw] AE → -18° rotation
+
+ [Unity] [Jaw] AE → -18° rotation
+
+ [Jaw] IH → -8° rotation
+
+ [Unity] [Jaw] IH → -8° rotation
+
+ [Jaw] W_OO → -12° rotation
+
+ [Unity] [Jaw] W_OO → -12° rotation
+
+ [Jaw] Ah → -20° rotation
+
+ [Unity] [Jaw] Ah → -20° rotation
+
+ [Unity] HTML5 Audio ended
+ [Unity] [Unity] HTML5 Audio ended
+ [TutorSession] Sending text query via WebSocket: Ready.
+ [TEXT QUERY] Sent: "Ready...."
+ Warning: Encountered two children with the same key, `temp-1760173043434`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+    at div
+    at div
+    at div
+    at TutorSession (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/components/tutor/TutorSession.tsx:51:40)
+    at Tutor (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/pages/Tutor.tsx:28:49)
+    at Route (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/wouter.js?v=071a956e:191:16)
+    at Switch (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/wouter.js?v=071a956e:247:17)
+    at main
+    at div
+    at div
+    at AppLayout (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/components/layout/AppLayout.tsx:41:37)
+    at UnityAvatarProvider (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/contexts/UnityAvatarContext.tsx:21:39)
+    at Router (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/App.tsx?v=iqjIpDfS4RyOhw81jU6k1:46:42)
+    at OverlayProvider (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/lib/useOverlay.tsx:20:35)
+    at QueryClientProvider (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/@tanstack_react-query.js?v=071a956e:2805:3)
+    at App
+printWarning @ chunk-RPCDYKBN.js?v=071a956e:521
+ Warning: Encountered two children with the same key, `temp-1760173043434`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+    at div
+    at div
+    at div
+    at TutorSession (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/components/tutor/TutorSession.tsx:51:40)
+    at Tutor (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/pages/Tutor.tsx:28:49)
+    at Route (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/wouter.js?v=071a956e:191:16)
+    at Switch (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/wouter.js?v=071a956e:247:17)
+    at main
+    at div
+    at div
+    at AppLayout (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/components/layout/AppLayout.tsx:41:37)
+    at UnityAvatarProvider (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/contexts/UnityAvatarContext.tsx:21:39)
+    at Router (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/App.tsx?v=iqjIpDfS4RyOhw81jU6k1:46:42)
+    at OverlayProvider (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/lib/useOverlay.tsx:20:35)
+    at QueryClientProvider (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/@tanstack_react-query.js?v=071a956e:2805:3)
+    at App
+printWarning @ chunk-RPCDYKBN.js?v=071a956e:521
+ Warning: Encountered two children with the same key, `temp-1760173043434`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+    at div
+    at div
+    at div
+    at TutorSession (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/components/tutor/TutorSession.tsx:51:40)
+    at Tutor (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/pages/Tutor.tsx:28:49)
+    at Route (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/wouter.js?v=071a956e:191:16)
+    at Switch (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/wouter.js?v=071a956e:247:17)
+    at main
+    at div
+    at div
+    at AppLayout (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/components/layout/AppLayout.tsx:41:37)
+    at UnityAvatarProvider (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/contexts/UnityAvatarContext.tsx:21:39)
+    at Router (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/App.tsx?v=iqjIpDfS4RyOhw81jU6k1:46:42)
+    at OverlayProvider (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/lib/useOverlay.tsx:20:35)
+    at QueryClientProvider (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/@tanstack_react-query.js?v=071a956e:2805:3)
+    at App
+printWarning @ chunk-RPCDYKBN.js?v=071a956e:521
+ Warning: Encountered two children with the same key, `temp-1760173043434`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+    at div
+    at div
+    at div
+    at TutorSession (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/components/tutor/TutorSession.tsx:51:40)
+    at Tutor (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/pages/Tutor.tsx:28:49)
+    at Route (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/wouter.js?v=071a956e:191:16)
+    at Switch (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/wouter.js?v=071a956e:247:17)
+    at main
+    at div
+    at div
+    at AppLayout (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/components/layout/AppLayout.tsx:41:37)
+    at UnityAvatarProvider (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/contexts/UnityAvatarContext.tsx:21:39)
+    at Router (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/App.tsx?v=iqjIpDfS4RyOhw81jU6k1:46:42)
+    at OverlayProvider (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/lib/useOverlay.tsx:20:35)
+    at QueryClientProvider (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/@tanstack_react-query.js?v=071a956e:2805:3)
+    at App
+printWarning @ chunk-RPCDYKBN.js?v=071a956e:521
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [STREAMING] ✅ Matching DB message found, clearing streaming response to prevent duplicate
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 1: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 2: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 158 phonemes for "Good morning! 😊 I'm glad to s..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Today, we will be..."
+ [STREAMING TTS] ✅ TTS ended - Total chunks: 37
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 4: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 5: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 7: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 10: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 8: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 11: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 14: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 13: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 15: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 16: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 18: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 19: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 20: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 25: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 17: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 23: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 24: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 30: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 22: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 32: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 29: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 27: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 31: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 33: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 34: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 43: 47 phonemes for "Today, we will be diving into ..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Today, we will be diving into the fascinating topi..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 39: 47 phonemes for "Today, we will be diving into ..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Today, we will be diving into the fascinating topi..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 40: 47 phonemes for "Today, we will be diving into ..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Today, we will be diving into the fascinating topi..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 37: 47 phonemes for "Today, we will be diving into ..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Today, we will be diving into the fascinating topi..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 45: 47 phonemes for "Today, we will be diving into ..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Today, we will be diving into the fascinating topi..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 41: 47 phonemes for "Today, we will be diving into ..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Today, we will be diving into the fascinating topi..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 42: 47 phonemes for "Today, we will be diving into ..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Today, we will be diving into the fascinating topi..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 48: 47 phonemes for "Today, we will be diving into ..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Today, we will be diving into the fascinating topi..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 50: 47 phonemes for "Today, we will be diving into ..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Today, we will be diving into the fascinating topi..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 47: 47 phonemes for "Today, we will be diving into ..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Today, we will be diving into the fascinating topi..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 49: 47 phonemes for "Today, we will be diving into ..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Today, we will be diving into the fascinating topi..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 56: 47 phonemes for "Today, we will be diving into ..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Today, we will be diving into the fascinating topi..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 55: 47 phonemes for "Today, we will be diving into ..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Today, we will be diving into the fascinating topi..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 58: 47 phonemes for "Today, we will be diving into ..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Today, we will be diving into the fascinating topi..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 59: 47 phonemes for "Today, we will be diving into ..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Today, we will be diving into the fascinating topi..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 61: 47 phonemes for "Today, we will be diving into ..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Today, we will be diving into the fascinating topi..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 63: 48 phonemes for "It's an essential concept in s..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "It's an essential concept in science, especially f..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 65: 48 phonemes for "It's an essential concept in s..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "It's an essential concept in science, especially f..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 70: 48 phonemes for "It's an essential concept in s..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "It's an essential concept in science, especially f..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 66: 48 phonemes for "It's an essential concept in s..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "It's an essential concept in science, especially f..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 68: 48 phonemes for "It's an essential concept in s..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "It's an essential concept in science, especially f..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 74: 48 phonemes for "It's an essential concept in s..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "It's an essential concept in science, especially f..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 80: 16 phonemes for "Are you ready to begin..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Are you ready to begin ..."
+ [TEXT QUERY] ✅ Response complete - Emotion: neutral, Phase: greeting
+ [TutorSession] Sending text query via WebSocket: Ready. Ready. Ready.
+ [TEXT QUERY] Sent: "Ready. Ready. Ready...."
+ [STREAMING] ✅ New assistant message detected (74725fe8-4911-4bce-80e5-3009c59aafce), clearing streaming response
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [STREAMING] ✅ Matching DB message found, clearing streaming response to prevent duplicate
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 9 phonemes for "Good morning..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 3: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 1: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 2: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 6: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 8: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 12: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 5: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 17: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 11: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 7: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 15: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 28: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 9: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 24: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 23: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 21: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 22: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 0: 158 phonemes for "Good morning! 😊 I'm glad to s..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "..."
+ [STREAMING TTS] ✅ TTS ended - Total chunks: 52
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 18: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 14: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 19: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 16: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 27: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 26: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 30: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 32: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 34: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 31: 38 phonemes for "😊 I'm glad to see your enthus..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 36: 47 phonemes for "Today, we will be diving into ..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Today, we will be diving into the fascinating topi..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 40: 47 phonemes for "Today, we will be diving into ..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Today, we will be diving into the fascinating topi..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 42: 47 phonemes for "Today, we will be diving into ..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Today, we will be diving into the fascinating topi..."
+ [PHONEME STREAM] 🎤 Received phoneme TTS chunk 43: 47 phonemes for "Today, we will be diving into ..."
+ [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:23
+ [Smart TTS Queue] 📊 Enqueue result: false
+ [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+ [TEXT QUERY] 📝 Chunk received: "Today, we will be diving into the fascinating topi..."
+useVoiceTutor.ts:312 [PHONEME STREAM] 🎤 Received phoneme TTS chunk 46: 47 phonemes for "Today, we will be diving into ..."
+SmartTTSQueue.ts:68 [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:68
+useVoiceTutor.ts:323 [Smart TTS Queue] 📊 Enqueue result: false
+useVoiceTutor.ts:346 [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+useVoiceTutor.ts:449 [TEXT QUERY] 📝 Chunk received: "Today, we will be diving into the fascinating topi..."
+useVoiceTutor.ts:312 [PHONEME STREAM] 🎤 Received phoneme TTS chunk 44: 47 phonemes for "Today, we will be diving into ..."
+SmartTTSQueue.ts:68 [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:68
+useVoiceTutor.ts:323 [Smart TTS Queue] 📊 Enqueue result: false
+useVoiceTutor.ts:346 [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+useVoiceTutor.ts:449 [TEXT QUERY] 📝 Chunk received: "Today, we will be diving into the fascinating topi..."
+useVoiceTutor.ts:312 [PHONEME STREAM] 🎤 Received phoneme TTS chunk 45: 47 phonemes for "Today, we will be diving into ..."
+SmartTTSQueue.ts:68 [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:68
+useVoiceTutor.ts:323 [Smart TTS Queue] 📊 Enqueue result: false
+useVoiceTutor.ts:346 [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+useVoiceTutor.ts:449 [TEXT QUERY] 📝 Chunk received: "Today, we will be diving into the fascinating topi..."
+useVoiceTutor.ts:312 [PHONEME STREAM] 🎤 Received phoneme TTS chunk 47: 47 phonemes for "Today, we will be diving into ..."
+SmartTTSQueue.ts:68 [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:68
+useVoiceTutor.ts:323 [Smart TTS Queue] 📊 Enqueue result: false
+useVoiceTutor.ts:346 [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+useVoiceTutor.ts:449 [TEXT QUERY] 📝 Chunk received: "Today, we will be diving into the fascinating topi..."
+useVoiceTutor.ts:312 [PHONEME STREAM] 🎤 Received phoneme TTS chunk 48: 47 phonemes for "Today, we will be diving into ..."
+SmartTTSQueue.ts:68 [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:68
+useVoiceTutor.ts:323 [Smart TTS Queue] 📊 Enqueue result: false
+useVoiceTutor.ts:346 [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+useVoiceTutor.ts:449 [TEXT QUERY] 📝 Chunk received: "Today, we will be diving into the fascinating topi..."
+useVoiceTutor.ts:312 [PHONEME STREAM] 🎤 Received phoneme TTS chunk 49: 47 phonemes for "Today, we will be diving into ..."
+SmartTTSQueue.ts:68 [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:68
+useVoiceTutor.ts:323 [Smart TTS Queue] 📊 Enqueue result: false
+useVoiceTutor.ts:346 [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+useVoiceTutor.ts:449 [TEXT QUERY] 📝 Chunk received: "Today, we will be diving into the fascinating topi..."
+useVoiceTutor.ts:312 [PHONEME STREAM] 🎤 Received phoneme TTS chunk 50: 47 phonemes for "Today, we will be diving into ..."
+SmartTTSQueue.ts:68 [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:68
+useVoiceTutor.ts:323 [Smart TTS Queue] 📊 Enqueue result: false
+useVoiceTutor.ts:346 [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+useVoiceTutor.ts:449 [TEXT QUERY] 📝 Chunk received: "Today, we will be diving into the fascinating topi..."
+useVoiceTutor.ts:312 [PHONEME STREAM] 🎤 Received phoneme TTS chunk 55: 47 phonemes for "Today, we will be diving into ..."
+SmartTTSQueue.ts:68 [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:68
+useVoiceTutor.ts:323 [Smart TTS Queue] 📊 Enqueue result: false
+useVoiceTutor.ts:346 [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+useVoiceTutor.ts:449 [TEXT QUERY] 📝 Chunk received: "Today, we will be diving into the fascinating topi..."
+useVoiceTutor.ts:312 [PHONEME STREAM] 🎤 Received phoneme TTS chunk 59: 47 phonemes for "Today, we will be diving into ..."
+SmartTTSQueue.ts:68 [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:68
+useVoiceTutor.ts:323 [Smart TTS Queue] 📊 Enqueue result: false
+useVoiceTutor.ts:346 [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+useVoiceTutor.ts:449 [TEXT QUERY] 📝 Chunk received: "Today, we will be diving into the fascinating topi..."
+useVoiceTutor.ts:312 [PHONEME STREAM] 🎤 Received phoneme TTS chunk 61: 47 phonemes for "Today, we will be diving into ..."
+SmartTTSQueue.ts:68 [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:68
+useVoiceTutor.ts:323 [Smart TTS Queue] 📊 Enqueue result: false
+useVoiceTutor.ts:346 [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+useVoiceTutor.ts:449 [TEXT QUERY] 📝 Chunk received: "Today, we will be diving into the fascinating topi..."
+useVoiceTutor.ts:312 [PHONEME STREAM] 🎤 Received phoneme TTS chunk 39: 47 phonemes for "Today, we will be diving into ..."
+SmartTTSQueue.ts:68 [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:68
+useVoiceTutor.ts:323 [Smart TTS Queue] 📊 Enqueue result: false
+useVoiceTutor.ts:346 [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+useVoiceTutor.ts:449 [TEXT QUERY] 📝 Chunk received: "Today, we will be diving into the fascinating topi..."
+useVoiceTutor.ts:312 [PHONEME STREAM] 🎤 Received phoneme TTS chunk 53: 47 phonemes for "Today, we will be diving into ..."
+SmartTTSQueue.ts:68 [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:68
+useVoiceTutor.ts:323 [Smart TTS Queue] 📊 Enqueue result: false
+useVoiceTutor.ts:346 [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+useVoiceTutor.ts:449 [TEXT QUERY] 📝 Chunk received: "Today, we will be diving into the fascinating topi..."
+useVoiceTutor.ts:312 [PHONEME STREAM] 🎤 Received phoneme TTS chunk 65: 48 phonemes for "It's an essential concept in s..."
+SmartTTSQueue.ts:68 [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:68
+useVoiceTutor.ts:323 [Smart TTS Queue] 📊 Enqueue result: false
+useVoiceTutor.ts:346 [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+useVoiceTutor.ts:449 [TEXT QUERY] 📝 Chunk received: "It's an essential concept in science, especially f..."
+useVoiceTutor.ts:312 [PHONEME STREAM] 🎤 Received phoneme TTS chunk 71: 48 phonemes for "It's an essential concept in s..."
+SmartTTSQueue.ts:68 [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:68
+useVoiceTutor.ts:323 [Smart TTS Queue] 📊 Enqueue result: false
+useVoiceTutor.ts:346 [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+useVoiceTutor.ts:449 [TEXT QUERY] 📝 Chunk received: "It's an essential concept in science, especially f..."
+useVoiceTutor.ts:312 [PHONEME STREAM] 🎤 Received phoneme TTS chunk 68: 48 phonemes for "It's an essential concept in s..."
+SmartTTSQueue.ts:68 [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:68
+useVoiceTutor.ts:323 [Smart TTS Queue] 📊 Enqueue result: false
+useVoiceTutor.ts:346 [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+useVoiceTutor.ts:449 [TEXT QUERY] 📝 Chunk received: "It's an essential concept in science, especially f..."
+useVoiceTutor.ts:312 [PHONEME STREAM] 🎤 Received phoneme TTS chunk 69: 48 phonemes for "It's an essential concept in s..."
+SmartTTSQueue.ts:68 [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:68
+useVoiceTutor.ts:323 [Smart TTS Queue] 📊 Enqueue result: false
+useVoiceTutor.ts:346 [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+useVoiceTutor.ts:449 [TEXT QUERY] 📝 Chunk received: "It's an essential concept in science, especially f..."
+useVoiceTutor.ts:312 [PHONEME STREAM] 🎤 Received phoneme TTS chunk 74: 48 phonemes for "It's an essential concept in s..."
+SmartTTSQueue.ts:68 [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:68
+useVoiceTutor.ts:323 [Smart TTS Queue] 📊 Enqueue result: false
+useVoiceTutor.ts:346 [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+useVoiceTutor.ts:449 [TEXT QUERY] 📝 Chunk received: "It's an essential concept in science, especially f..."
+useVoiceTutor.ts:312 [PHONEME STREAM] 🎤 Received phoneme TTS chunk 75: 48 phonemes for "It's an essential concept in s..."
+SmartTTSQueue.ts:68 [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:68
+useVoiceTutor.ts:323 [Smart TTS Queue] 📊 Enqueue result: false
+useVoiceTutor.ts:346 [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+useVoiceTutor.ts:449 [TEXT QUERY] 📝 Chunk received: "It's an essential concept in science, especially f..."
+useVoiceTutor.ts:312 [PHONEME STREAM] 🎤 Received phoneme TTS chunk 79: 16 phonemes for "Are you ready to begin..."
+SmartTTSQueue.ts:68 [TTS Queue] ❌ Rejected - avatar not ready: Object
+enqueue @ SmartTTSQueue.ts:68
+useVoiceTutor.ts:323 [Smart TTS Queue] 📊 Enqueue result: false
+useVoiceTutor.ts:346 [Smart TTS Queue] ⏭️ TTS rejected - Avatar not ready or queue validation failed
+useVoiceTutor.ts:449 [TEXT QUERY] 📝 Chunk received: "Are you ready to begin ..."
+useVoiceTutor.ts:467 [TEXT QUERY] ✅ Response complete - Emotion: confident, Phase: greeting
+TutorSession.tsx:897 [TTS] ✅ Avatar VISIBLE - Auto-playing with lip-sync: 74725fe8-4911-4bce-80e5-3009c59aafce
+TutorSession.tsx:898 [TTS] Chat mode: tutor - Will use PHONEME TTS
+TutorSession.tsx:906 [TTS] Using SSML auto-play with phonemes
+TutorSession.tsx:577 [TTS SSML] playSSMLAudio called for message: 74725fe8-4911-4bce-80e5-3009c59aafce
+TutorSession.tsx:599 [TTS SSML] Setting playing audio to: 74725fe8-4911-4bce-80e5-3009c59aafce
+TutorSession.tsx:608 [TTS SSML] Fetching SSML-based TTS - ChatId: 50041c65-8f74-460e-af22-2e882e77a53f SSML length: 256 Persona: garima Language: en
+TutorSession.tsx:611 [TTS SSML] 🔍 REQUEST BODY: {
+  "chatId": "50041c65-8f74-460e-af22-2e882e77a53f",
+  "ssml": "<speak><prosody rate=\"medium\" pitch=\"+0%\"><s>Hello!</s><break time=\"250ms\"/><s>I&apos;m doing great, thank you for asking!</s><break time=\"250ms\"/><s>😊 How about you?</s><break time=\"250ms\"/><s>Ready to dive into some learning today?</s></prosody></speak>",
+  "persona": "garima",
+  "language": "en"
+}
+TutorSession.tsx:622 [TTS SSML] Response status: 200
+TutorSession.tsx:628 [TTS SSML] Received - Phonemes: 80 Audio base64 length: 91384
+TutorSession.tsx:634 [TTS SSML] Converted to blob, size: 68537
+TutorSession.tsx:639 [Avatar] Status check - Ready: true Loading: false
+TutorSession.tsx:690 [Avatar] ✅ Avatar ready - sending SSML audio to Unity WebGL with lip-sync
+TutorSession.tsx:694 [Avatar] 🎵 Sending SSML phoneme-based lip-sync - Phonemes: 80
+useUnityBridge.ts:307 [Unity Bridge] 🎵 Sending audio + phonemes to Unity - Phonemes: 80
+useUnityBridge.ts:316 [Unity Bridge] ✅ Audio + phonemes sent to Unity iframe
+TutorSession.tsx:705 [Avatar] ✅ SSML audio sent to Unity successfully
+injected.js:27 [Unity] 📩 Message received: PLAY_TTS_WITH_PHONEMES | unityInstance ready: true | audioUnlocked: true
+injected.js:27 [Unity] 🎵 PLAY_TTS_WITH_PHONEMES received - Phonemes: 80 Audio unlocked: true
+injected.js:27 [Unity] 🔍 DEBUG - First 3 phonemes: [{"time":6,"blendshape":"K_G_H_NG","weight":1},{"time":130,"blendshape":"Er","weight":1},{"time":170,"blendshape":"T_L_D_N","weight":1}]
+injected.js:27 [Unity] ✅ Playing audio + sending phonemes to Unity...
+injected.js:27 [Unity] 🔍 DEBUG - Unity instance exists: true
+injected.js:27 [Unity] Using HTML5 Audio fallback with amplitude lip-sync
+injected.js:27 [Unity] 📤 Sending phonemes to AvatarController - Count: 80
+injected.js:27 [Unity] 📦 Phoneme JSON length: 3622 chars
+injected.js:27 [Unity] 🚀 CALLING PlayPhonemeSequence NOW...
+injected.js:27 [Avatar] Received phoneme data: {"phonemes":[{"time":6,"blendshape":"K_G_H_NG","weight":1},{"time":130,"blendshape":"Er","weight":1},{"time":170,"blendshape":"T_L_D_N","weight":1},{"time":282,"blendshape":"Er","weight":1},{"time":602,"blendshape":"sil","weight":0},{"time":1632,"blendshape":"Ah","weight":1},{"time":1830,"blendshape":"B_M_P","weight":1},{"time":1912,"blendshape":"T_L_D_N","weight":1},{"time":1971,"blendshape":"W_OO","weight":1},{"time":2051,"blendshape":"IH","weight":1},{"time":2112,"blendshape":"K_G_H_NG","weight":1},{"time":2190,"blendshape":"K_G_H_NG","weight":1},{"time":2242,"blendshape":"R","weight":1},{"time":2350,"blendshape":"EE","weight":1},{"time":2551,"blendshape":"T_L_D_N","weight":1},{"time":2733,"blendshape":"sil","weight":0},{"time":2927,"blendshape":"TH","weight":1},{"time":3002,"blendshape":"Ah","weight":1},{"time":3084,"blendshape":"K_G_H_NG","weight":1},{"time":3164,"blendshape":"K_G_H_NG","weight":1},{"time":3234,"blendshape":"IH","weight":1},{"time":3295,"blendshape":"W_OO","weight":1},{"time":3346,"blendshape":"F_V","weight":1},{"time":3455,"blendshape":"Er","weight":1},{"time":3501,"blendshape":"R","weight":1},{"time":3575,"blendshape":"Ah","weight":1},{"time":3712,"blendshape":"S_Z","weight":1},{"time":3824,"blendshape":"K_G_H_NG","weight":1},{"time":3915,"blendshape":"IH","weight":1},{"time":4016,"blendshape":"K_G_H_NG","weight":1},{"time":4223,"blendshape":"sil","weight":0},{"time":5253,"blendshape":"S_Z","weight":1},{"time":5433,"blendshape":"B_M_P","weight":1},{"time":5557,"blendshape":"Ah","weight":1},{"time":5697,"blendshape":"T_L_D_N","weight":1},{"time":5778,"blendshape":"IH","weight":1},{"time":5855,"blendshape":"F_V","weight":1},{"time":5998,"blendshape":"EE","weight":1},{"time":6117,"blendshape":"S_Z","weight":1},{"time":6224,"blendshape":"IH","weight":1},{"time":6264,"blendshape":"B_M_P","weight":1},{"time":6364,"blendshape":"Er","weight":1},{"time":6486,"blendshape":"Ch_J","weight":1},{"time":6627,"blendshape":"IH","weight":1},{"time":6877,"blendshape":"sil","weight":0},{"time":7072,"blendshape":"K_G_H_NG","weight":1},{"time":7199,"blendshape":"Ah","weight":1},{"time":7297,"blendshape":"Er","weight":1},{"time":7326,"blendshape":"B_M_P","weight":1},{"time":7407,"blendshape":"Ah","weight":1},{"time":7538,"blendshape":"T_L_D_N","weight":1},{"time":7669,"blendshape":"IH","weight":1},{"time":7780,"blendshape":"W_OO","weight":1},{"time":7975,"blendshape":"sil","weight":0},{"time":9005,"blendshape":"R","weight":1},{"time":9145,"blendshape":"AE","weight":1},{"time":9239,"blendshape":"T_L_D_N","weight":1},{"time":9306,"blendshape":"IH","weight":1},{"time":9387,"blendshape":"T_L_D_N","weight":1},{"time":9481,"blendshape":"W_OO","weight":1},{"time":9531,"blendshape":"T_L_D_N","weight":1},{"time":9619,"blendshape":"Ah","weight":1},{"time":9831,"blendshape":"F_V","weight":1},{"time":9886,"blendshape":"IH","weight":1},{"time":9935,"blendshape":"T_L_D_N","weight":1},{"time":9996,"blendshape":"T_L_D_N","weight":1},{"time":10059,"blendshape":"W_OO","weight":1},{"time":10112,"blendshape":"S_Z","weight":1},{"time":10236,"blendshape":"AE","weight":1},{"time":10319,"blendshape":"B_M_P","weight":1},{"time":10419,"blendshape":"T_L_D_N","weight":1},{"time":10525,"blendshape":"AE","weight":1},{"time":10606,"blendshape":"T_L_D_N","weight":1},{"time":10681,"blendshape":"IH","weight":1},{"time":10718,"blendshape":"K_G_H_NG","weight":1},{"time":10801,"blendshape":"T_L_D_N","weight":1},{"time":10884,"blendshape":"Er","weight":1},{"time":10912,"blendshape":"T_L_D_N","weight":1},{"time":10998,"blendshape":"EE","weight":1},{"time":11334,"blendshape":"sil","weight":0}]}
+
+injected.js:27 [Unity] ✅✅✅ PlayPhonemeSequence SUCCESSFULLY CALLED! ✅✅✅
+useUnityBridge.ts:184 [Unity] [Unity] 📩 Message received: PLAY_TTS_WITH_PHONEMES | unityInstance ready: true | audioUnlocked: true
+useUnityBridge.ts:184 [Unity] [Unity] 🎵 PLAY_TTS_WITH_PHONEMES received - Phonemes: 80 Audio unlocked: true
+useUnityBridge.ts:184 [Unity] [Unity] 🔍 DEBUG - First 3 phonemes: [{"time":6,"blendshape":"K_G_H_NG","weight":1},{"time":130,"blendshape":"Er","weight":1},{"time":170,"blendshape":"T_L_D_N","weight":1}]
+useUnityBridge.ts:184 [Unity] [Unity] ✅ Playing audio + sending phonemes to Unity...
+useUnityBridge.ts:184 [Unity] [Unity] 🔍 DEBUG - Unity instance exists: true
+useUnityBridge.ts:184 [Unity] [Unity] Using HTML5 Audio fallback with amplitude lip-sync
+injected.js:27 [Unity] HTML5 Audio playing, starting amplitude meter
+useUnityBridge.ts:184 [Unity] [Unity] 📤 Sending phonemes to AvatarController - Count: 80
+useUnityBridge.ts:184 [Unity] [Unity] 📦 Phoneme JSON length: 3622 chars
+useUnityBridge.ts:184 [Unity] [Unity] 🚀 CALLING PlayPhonemeSequence NOW...
+useUnityBridge.ts:184 [Unity] [Avatar] Received phoneme data: {"phonemes":[{"time":6,"blendshape":"K_G_H_NG","weight":1},{"time":130,"blendshape":"Er","weight":1},{"time":170,"blendshape":"T_L_D_N","weight":1},{"time":282,"blendshape":"Er","weight":1},{"time":602,"blendshape":"sil","weight":0},{"time":1632,"blendshape":"Ah","weight":1},{"time":1830,"blendshape":"B_M_P","weight":1},{"time":1912,"blendshape":"T_L_D_N","weight":1},{"time":1971,"blendshape":"W_OO","weight":1},{"time":2051,"blendshape":"IH","weight":1},{"time":2112,"blendshape":"K_G_H_NG","weight":1},{"time":2190,"blendshape":"K_G_H_NG","weight":1},{"time":2242,"blendshape":"R","weight":1},{"time":2350,"blendshape":"EE","weight":1},{"time":2551,"blendshape":"T_L_D_N","weight":1},{"time":2733,"blendshape":"sil","weight":0},{"time":2927,"blendshape":"TH","weight":1},{"time":3002,"blendshape":"Ah","weight":1},{"time":3084,"blendshape":"K_G_H_NG","weight":1},{"time":3164,"blendshape":"K_G_H_NG","weight":1},{"time":3234,"blendshape":"IH","weight":1},{"time":3295,"blendshape":"W_OO","weight":1},{"time":3346,"blendshape":"F_V","weight":1},{"time":3455,"blendshape":"Er","weight":1},{"time":3501,"blendshape":"R","weight":1},{"time":3575,"blendshape":"Ah","weight":1},{"time":3712,"blendshape":"S_Z","weight":1},{"time":3824,"blendshape":"K_G_H_NG","weight":1},{"time":3915,"blendshape":"IH","weight":1},{"time":4016,"blendshape":"K_G_H_NG","weight":1},{"time":4223,"blendshape":"sil","weight":0},{"time":5253,"blendshape":"S_Z","weight":1},{"time":5433,"blendshape":"B_M_P","weight":1},{"time":5557,"blendshape":"Ah","weight":1},{"time":5697,"blendshape":"T_L_D_N","weight":1},{"time":5778,"blendshape":"IH","weight":1},{"time":5855,"blendshape":"F_V","weight":1},{"time":5998,"blendshape":"EE","weight":1},{"time":6117,"blendshape":"S_Z","weight":1},{"time":6224,"blendshape":"IH","weight":1},{"time":6264,"blendshape":"B_M_P","weight":1},{"time":6364,"blendshape":"Er","weight":1},{"time":6486,"blendshape":"Ch_J","weight":1},{"time":6627,"blendshape":"IH","weight":1},{"time":6877,"blendshape":"sil","weight":0},{"time":7072,"blendshape":"K_G_H_NG","weight":1},{"time":7199,"blendshape":"Ah","weight":1},{"time":7297,"blendshape":"Er","weight":1},{"time":7326,"blendshape":"B_M_P","weight":1},{"time":7407,"blendshape":"Ah","weight":1},{"time":7538,"blendshape":"T_L_D_N","weight":1},{"time":7669,"blendshape":"IH","weight":1},{"time":7780,"blendshape":"W_OO","weight":1},{"time":7975,"blendshape":"sil","weight":0},{"time":9005,"blendshape":"R","weight":1},{"time":9145,"blendshape":"AE","weight":1},{"time":9239,"blendshape":"T_L_D_N","weight":1},{"time":9306,"blendshape":"IH","weight":1},{"time":9387,"blendshape":"T_L_D_N","weight":1},{"time":9481,"blendshape":"W_OO","weight":1},{"time":9531,"blendshape":"T_L_D_N","weight":1},{"time":9619,"blendshape":"Ah","weight":1},{"time":9831,"blendshape":"F_V","weight":1},{"time":9886,"blendshape":"IH","weight":1},{"time":9935,"blendshape":"T_L_D_N","weight":1},{"time":9996,"blendshape":"T_L_D_N","weight":1},{"time":10059,"blendshape":"W_OO","weight":1},{"time":10112,"blendshape":"S_Z","weight":1},{"time":10236,"blendshape":"AE","weight":1},{"time":10319,"blendshape":"B_M_P","weight":1},{"time":10419,"blendshape":"T_L_D_N","weight":1},{"time":10525,"blendshape":"AE","weight":1},{"time":10606,"blendshape":"T_L_D_N","weight":1},{"time":10681,"blendshape":"IH","weight":1},{"time":10718,"blendshape":"K_G_H_NG","weight":1},{"time":10801,"blendshape":"T_L_D_N","weight":1},{"time":10884,"blendshape":"Er","weight":1},{"time":10912,"blendshape":"T_L_D_N","weight":1},{"time":10998,"blendshape":"EE","weight":1},{"time":11334,"blendshape":"sil","weight":0}]}
+
+useUnityBridge.ts:184 [Unity] [Unity] ✅✅✅ PlayPhonemeSequence SUCCESSFULLY CALLED! ✅✅✅
+useUnityBridge.ts:196 [Unity Bridge] ✅ Audio playback started: 74725fe8-4911-4bce-80e5-3009c59aafce
+useUnityBridge.ts:184 [Unity] [Unity] HTML5 Audio playing, starting amplitude meter
+injected.js:27 [Jaw] Er → -7° rotation
+
+useUnityBridge.ts:184 [Unity] [Jaw] Er → -7° rotation
+
+injected.js:27 [Jaw] Er → -7° rotation
+
+useUnityBridge.ts:184 [Unity] [Jaw] Er → -7° rotation
+
+injected.js:27 [Jaw] Ah → -20° rotation
+
+useUnityBridge.ts:184 [Unity] [Jaw] Ah → -20° rotation
+
+injected.js:27 [Jaw] W_OO → -12° rotation
+
+useUnityBridge.ts:184 [Unity] [Jaw] W_OO → -12° rotation
+
+injected.js:27 [Jaw] IH → -8° rotation
+
+useUnityBridge.ts:184 [Unity] [Jaw] IH → -8° rotation
+
+injected.js:27 [Jaw] EE → -6° rotation
+
+useUnityBridge.ts:184 [Unity] [Jaw] EE → -6° rotation
+
+injected.js:27 [Jaw] Ah → -20° rotation
+
+useUnityBridge.ts:184 [Unity] [Jaw] Ah → -20° rotation
+
+injected.js:27 [Jaw] IH → -8° rotation
+
+useUnityBridge.ts:184 [Unity] [Jaw] IH → -8° rotation
+
+injected.js:27 [Jaw] W_OO → -12° rotation
+
+useUnityBridge.ts:184 [Unity] [Jaw] W_OO → -12° rotation
+
+injected.js:27 [Jaw] Er → -7° rotation
+
+useUnityBridge.ts:184 [Unity] [Jaw] Er → -7° rotation
+
+injected.js:27 [Jaw] Ah → -20° rotation
+
+useUnityBridge.ts:184 [Unity] [Jaw] Ah → -20° rotation
+
+injected.js:27 [Jaw] IH → -8° rotation
+
+useUnityBridge.ts:184 [Unity] [Jaw] IH → -8° rotation
+
+injected.js:27 [Jaw] Ah → -20° rotation
+
+useUnityBridge.ts:184 [Unity] [Jaw] Ah → -20° rotation
+
+injected.js:27 [Jaw] IH → -8° rotation
+
+useUnityBridge.ts:184 [Unity] [Jaw] IH → -8° rotation
+
+injected.js:27 [Jaw] EE → -6° rotation
+
+useUnityBridge.ts:184 [Unity] [Jaw] EE → -6° rotation
+
+injected.js:27 [Jaw] IH → -8° rotation
+
+useUnityBridge.ts:184 [Unity] [Jaw] IH → -8° rotation
+
+injected.js:27 [Jaw] Er → -7° rotation
+
+useUnityBridge.ts:184 [Unity] [Jaw] Er → -7° rotation
+
+injected.js:27 [Jaw] IH → -8° rotation
+
+useUnityBridge.ts:184 [Unity] [Jaw] IH → -8° rotation
+
+injected.js:27 [Jaw] Ah → -20° rotation
+
+useUnityBridge.ts:184 [Unity] [Jaw] Ah → -20° rotation
+
+injected.js:27 [Jaw] Er → -7° rotation
+
+useUnityBridge.ts:184 [Unity] [Jaw] Er → -7° rotation
+
+injected.js:27 [Jaw] Ah → -20° rotation
+
+useUnityBridge.ts:184 [Unity] [Jaw] Ah → -20° rotation
+
+injected.js:27 [Jaw] IH → -8° rotation
+
+useUnityBridge.ts:184 [Unity] [Jaw] IH → -8° rotation
+
+injected.js:27 [Jaw] W_OO → -12° rotation
+
+useUnityBridge.ts:184 [Unity] [Jaw] W_OO → -12° rotation
+
+injected.js:27 [Jaw] AE → -18° rotation
+
+useUnityBridge.ts:184 [Unity] [Jaw] AE → -18° rotation
+
+injected.js:27 [Jaw] IH → -8° rotation
+
+useUnityBridge.ts:184 [Unity] [Jaw] IH → -8° rotation
+
+injected.js:27 [Jaw] W_OO → -12° rotation
+
+useUnityBridge.ts:184 [Unity] [Jaw] W_OO → -12° rotation
+
+injected.js:27 [Jaw] Ah → -20° rotation
+
+useUnityBridge.ts:184 [Unity] [Jaw] Ah → -20° rotation
+
+injected.js:27 [Jaw] IH → -8° rotation
+
+useUnityBridge.ts:184 [Unity] [Jaw] IH → -8° rotation
+
+injected.js:27 [Jaw] W_OO → -12° rotation
+
+useUnityBridge.ts:184 [Unity] [Jaw] W_OO → -12° rotation
+
+injected.js:27 [Jaw] AE → -18° rotation
+
+useUnityBridge.ts:184 [Unity] [Jaw] AE → -18° rotation
+
+injected.js:27 [Jaw] AE → -18° rotation
+
+useUnityBridge.ts:184 [Unity] [Jaw] AE → -18° rotation
+
+injected.js:27 [Jaw] IH → -8° rotation
+
+useUnityBridge.ts:184 [Unity] [Jaw] IH → -8° rotation
+
+injected.js:27 [Jaw] Er → -7° rotation
+
+useUnityBridge.ts:184 [Unity] [Jaw] Er → -7° rotation
+
+injected.js:27 [Jaw] EE → -6° rotation
+
+useUnityBridge.ts:184 [Unity] [Jaw] EE → -6° rotation
+
+injected.js:27 [Unity] HTML5 Audio ended
+useUnityBridge.ts:184 [Unity] [Unity] HTML5 Audio ended
+ [TEXT QUERY] ✅ Response complete - Emotion: confident, Phase: greeting

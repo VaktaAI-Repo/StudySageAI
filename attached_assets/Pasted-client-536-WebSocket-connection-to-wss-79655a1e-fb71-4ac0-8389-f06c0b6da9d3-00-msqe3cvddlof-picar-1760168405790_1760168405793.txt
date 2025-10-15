@@ -1,0 +1,545 @@
+client:536 WebSocket connection to 'wss://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/?token=RYPIw3VyGitI' failed: 
+setupWebSocket @ client:536
+client:536 Uncaught (in promise) SyntaxError: Failed to construct 'WebSocket': The URL 'wss://localhost:undefined/?token=RYPIw3VyGitI' is invalid.
+    at setupWebSocket (client:536:19)
+    at fallback (client:509:16)
+    at WebSocket.<anonymous> (client:555:7)
+chunk-RPCDYKBN.js?v=071a956e:21551 Download the React DevTools for a better development experience: https://reactjs.org/link/react-devtools
+index.html:1 An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+useUnityBridge.ts:80 [Unity Bridge] Starting handshake...
+injected.js:27 [Unity] 📡 Fetching S3 presigned URLs...
+useUnityBridge.ts:151 [Unity Bridge] Rejected message before handshake: forward-log
+handleMessage @ useUnityBridge.ts:151
+useUnityBridge.ts:151 [Unity Bridge] Rejected message before handshake: forward-network-request
+handleMessage @ useUnityBridge.ts:151
+injected.js:27 [Unity] ✅ S3 URLs fetched successfully
+useUnityBridge.ts:151 [Unity Bridge] Rejected message before handshake: forward-log
+handleMessage @ useUnityBridge.ts:151
+useUnityBridge.ts:80 [Unity Bridge] Starting handshake...
+injected.js:27 [Unity] Handshake complete with origin: https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev
+injected.js:27 [Unity] Console forwarding enabled ✅
+useUnityBridge.ts:151 [Unity Bridge] Rejected message before handshake: forward-log
+handleMessage @ useUnityBridge.ts:151
+useUnityBridge.ts:151 [Unity Bridge] Rejected message before handshake: forward-log
+handleMessage @ useUnityBridge.ts:151
+useUnityBridge.ts:151 [Unity Bridge] Rejected message before handshake: forward-log
+handleMessage @ useUnityBridge.ts:151
+useUnityBridge.ts:151 [Unity Bridge] Rejected message before handshake: UNITY_LOG
+handleMessage @ useUnityBridge.ts:151
+useUnityBridge.ts:140 [Unity Bridge] Trusted origin established: https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev
+useUnityBridge.ts:141 [Unity Bridge] Handshake complete ✅
+injected.js:27 navigator.mediaDevices support available
+useUnityBridge.ts:184 [Unity] navigator.mediaDevices support available
+useUnityBridge.ts:76 [Unity Bridge] Already initialized, skipping handshake
+useUnityBridge.ts:76 [Unity Bridge] Already initialized, skipping handshake
+useUnityBridge.ts:76 [Unity Bridge] Already initialized, skipping handshake
+useUnityBridge.ts:76 [Unity Bridge] Already initialized, skipping handshake
+useUnityBridge.ts:76 [Unity Bridge] Already initialized, skipping handshake
+useUnityBridge.ts:121 [Unity Bridge] Rejected message from non-iframe source
+handleMessage @ useUnityBridge.ts:121
+useUnityBridge.ts:76 [Unity Bridge] Already initialized, skipping handshake
+useUnityBridge.ts:76 [Unity Bridge] Already initialized, skipping handshake
+useUnityBridge.ts:76 [Unity Bridge] Already initialized, skipping handshake
+useUnityBridge.ts:76 [Unity Bridge] Already initialized, skipping handshake
+useUnityBridge.ts:76 [Unity Bridge] Already initialized, skipping handshake
+useUnityBridge.ts:76 [Unity Bridge] Already initialized, skipping handshake
+useUnityBridge.ts:76 [Unity Bridge] Already initialized, skipping handshake
+useUnityBridge.ts:76 [Unity Bridge] Already initialized, skipping handshake
+useUnityBridge.ts:76 [Unity Bridge] Already initialized, skipping handshake
+useUnityBridge.ts:76 [Unity Bridge] Already initialized, skipping handshake
+injected.js:27 [UnityMemory] Configuration Parameters - Can be set up in boot.config
+
+injected.js:27     "memorysetup-allocator-temp-initial-block-size-main=262144"
+
+injected.js:27     "memorysetup-allocator-temp-initial-block-size-worker=262144"
+
+injected.js:27     "memorysetup-temp-allocator-size-audio-worker=65536"
+
+injected.js:27     "memorysetup-temp-allocator-size-background-worker=32768"
+
+injected.js:27     "memorysetup-bucket-allocator-granularity=16"
+
+injected.js:27     "memorysetup-bucket-allocator-bucket-count=8"
+
+injected.js:27     "memorysetup-bucket-allocator-block-size=4194304"
+
+injected.js:27     "memorysetup-bucket-allocator-block-count=1"
+
+injected.js:27     "memorysetup-main-allocator-block-size=16777216"
+
+injected.js:27     "memorysetup-thread-allocator-block-size=16777216"
+
+injected.js:27     "memorysetup-gfx-main-allocator-block-size=16777216"
+
+injected.js:27     "memorysetup-gfx-thread-allocator-block-size=16777216"
+
+injected.js:27     "memorysetup-cache-allocator-block-size=4194304"
+
+injected.js:27     "memorysetup-typetree-allocator-block-size=2097152"
+
+injected.js:27     "memorysetup-profiler-bucket-allocator-granularity=16"
+
+injected.js:27     "memorysetup-profiler-bucket-allocator-bucket-count=8"
+
+injected.js:27     "memorysetup-profiler-bucket-allocator-block-size=4194304"
+
+injected.js:27     "memorysetup-profiler-bucket-allocator-block-count=1"
+
+injected.js:27     "memorysetup-profiler-allocator-block-size=16777216"
+
+injected.js:27     "memorysetup-profiler-editor-allocator-block-size=1048576"
+
+injected.js:27     "memorysetup-temp-allocator-size-main=4194304"
+
+injected.js:27     "memorysetup-job-temp-allocator-block-size=2097152"
+
+injected.js:27     "memorysetup-job-temp-allocator-block-size-background=1048576"
+
+injected.js:27     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+
+injected.js:27 [PhysX] Initialized SinglethreadedTaskDispatcher.
+
+injected.js:27 Loading player data from data.unity3d
+
+injected.js:27 Initialize engine version: 2022.3.53f1 (df4e529d20d3)
+
+injected.js:27 Creating WebGL 2.0 context.
+injected.js:27 Renderer: WebKit WebGL
+
+injected.js:27 Vendor:   WebKit
+
+injected.js:27 Version:  OpenGL ES 3.0 (WebGL 2.0 (OpenGL ES 3.0 Chromium))
+
+injected.js:27 GLES:     3
+
+injected.js:27  EXT_clip_control EXT_color_buffer_float EXT_color_buffer_half_float EXT_conservative_depth EXT_depth_clamp EXT_disjoint_timer_query_webgl2 EXT_float_blend EXT_polygon_offset_clamp EXT_render_snorm EXT_texture_compression_bptc EXT_texture_compression_rgtc EXT_texture_filter_anisotropic EXT_texture_mirror_clamp_to_edge EXT_texture_norm16 KHR_parallel_shader_compile NV_shader_noperspective_interpolation OES_draw_buffers_indexed OES_sample_variables OES_shader_multisample_interpolation OES_texture_float_linear WEBGL_blend_func_extended WEBGL_clip_cull_distance WEBGL_compressed_texture_astc WEBGL_compressed_texture_etc WEBGL_compressed_texture_etc1 WEBGL_compressed_texture_pvrtc WEBGL_compressed_texture_s3tc WEBGL_compressed_texture_s3tc_srgb WEBGL_debug_renderer_info WEBGL_debug_shaders WEBGL_lose_context WEBGL_multi_draw WEBGL_polygon_mode WEBGL_provoking_vertex WEBGL_render_shared_exponent WEBGL_stencil_texturing GL_EXT_clip_control GL_EXT_color_buffer_float GL_EXT_color_buffer_half_float GL_EXT_conservative_
+
+injected.js:27 depth GL_EXT_depth_clamp GL_EXT_disjoint_timer_query_webgl2 GL_EXT_float_blend GL_EXT_polygon_offset_clamp GL_EXT_render_snorm GL_EXT_texture_compression_bptc GL_EXT_texture_compression_rgtc GL_EXT_texture_filter_anisotropic GL_EXT_texture_mirror_clamp_to_edge GL_EXT_texture_norm16 GL_KHR_parallel_shader_compile GL_NV_shader_noperspective_interpolation GL_OES_draw_buffers_indexed GL_OES_sample_variables GL_OES_shader_multisample_interpolation GL_OES_texture_float_linear GL_WEBGL_blend_func_extended GL_WEBGL_clip_cull_distance GL_WEBGL_compressed_texture_astc GL_WEBGL_compressed_texture_etc GL_WEBGL_compressed_texture_etc1 GL_WEBGL_compressed_texture_pvrtc GL_WEBGL_compressed_texture_s3tc GL_WEBGL_compressed_texture_s3tc_srgb GL_WEBGL_debug_renderer_info GL_WEBGL_debug_shaders GL_WEBGL_lose_context GL_WEBGL_multi_draw GL_WEBGL_polygon_mode GL_WEBGL_provoking_vertex GL_WEBGL_render_shared_exponent GL_WEBGL_stencil_texturing
+
+WebGL: INVALID_ENUM: getInternalformatParameter: invalid internalformat
+WebGL: INVALID_ENUM: getInternalformatParameter: invalid internalformat
+WebGL: INVALID_ENUM: getInternalformatParameter: invalid internalformat
+WebGL: INVALID_ENUM: getInternalformatParameter: invalid internalformat
+WebGL: INVALID_ENUM: getInternalformatParameter: invalid internalformat
+WebGL: INVALID_ENUM: getInternalformatParameter: invalid internalformat
+injected.js:27 OPENGL LOG: Creating OpenGL ES 3.0 graphics device ; Context level  <OpenGL ES 3.0> ; Context handle 1
+
+injected.js:27 Input Manager initialize...
+
+injected.js:27 PlatformGetStacktrace
+
+injected.js:27 Shader 'Reallusion/Amplify/RL_SkinShader_Variants_3D' uses 33 texture parameters, more than the 32 supported by the current graphics device.
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[55282]:0x1231872
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[39272]:0xa54ec8
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[50628]:0x1101418
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[50624]:0x110017c
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[49265]:0x10581cb
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[49266]:0x105c8e8
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[52116]:0x1193a18
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[52164]:0x11a077d
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[48740]:0xfca003
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[48751]:0xfcb4b2
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[48763]:0xfcc603
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[48764]:0xfcc7b2
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[55404]:0x12599ae
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[55410]:0x125a062
+    at Module._main (https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.framework.js.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=ff376d75a3ace31a0437f0f69ad68e884d3d6df2cf7c7
+
+
+(anonymous) @ injected.js:27
+injected.js:27 PlatformGetStacktrace
+
+injected.js:27 Shader 'Reallusion/Amplify/RL_SkinShader_Variants_3D' uses 34 texture parameters, more than the 32 supported by the current graphics device.
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[55282]:0x1231872
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[39272]:0xa54ec8
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[50628]:0x1101418
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[50624]:0x110017c
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[49265]:0x10581cb
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[49266]:0x105c8e8
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[52116]:0x1193a18
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[52164]:0x11a077d
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[48740]:0xfca003
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[48751]:0xfcb4b2
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[48763]:0xfcc603
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[48764]:0xfcc7b2
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[55404]:0x12599ae
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[55410]:0x125a062
+    at Module._main (https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.framework.js.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=ff376d75a3ace31a0437f0f69ad68e884d3d6df2cf7c7
+
+
+(anonymous) @ injected.js:27
+injected.js:27 [PhysX] Initialized SinglethreadedTaskDispatcher.
+
+injected.js:27 UnloadTime: 2.800000 ms
+
+injected.js:27 [Unity] Instance created successfully
+injected.js:27 [Unity] ⏰ Calling OnUnityReady directly...
+injected.js:27 [Unity] Avatar instance ready
+injected.js:27 [Unity] 🔓 Attempting audio unlock for phoneme lip-sync...
+injected.js:27 [Unity] 🔍 AudioContext state: running
+injected.js:27 [Unity] ✅ AudioContext already running - audio unlocked!
+injected.js:27 [Unity] Handshake complete, notifying React...
+useUnityBridge.ts:184 [Unity] [UnityMemory] Configuration Parameters - Can be set up in boot.config
+
+useUnityBridge.ts:184 [Unity]     "memorysetup-allocator-temp-initial-block-size-main=262144"
+
+useUnityBridge.ts:184 [Unity]     "memorysetup-allocator-temp-initial-block-size-worker=262144"
+
+useUnityBridge.ts:184 [Unity]     "memorysetup-temp-allocator-size-audio-worker=65536"
+
+useUnityBridge.ts:184 [Unity]     "memorysetup-temp-allocator-size-background-worker=32768"
+
+useUnityBridge.ts:184 [Unity]     "memorysetup-bucket-allocator-granularity=16"
+
+useUnityBridge.ts:184 [Unity]     "memorysetup-bucket-allocator-bucket-count=8"
+
+useUnityBridge.ts:184 [Unity]     "memorysetup-bucket-allocator-block-size=4194304"
+
+useUnityBridge.ts:184 [Unity]     "memorysetup-bucket-allocator-block-count=1"
+
+useUnityBridge.ts:184 [Unity]     "memorysetup-main-allocator-block-size=16777216"
+
+useUnityBridge.ts:184 [Unity]     "memorysetup-thread-allocator-block-size=16777216"
+
+useUnityBridge.ts:184 [Unity]     "memorysetup-gfx-main-allocator-block-size=16777216"
+
+useUnityBridge.ts:184 [Unity]     "memorysetup-gfx-thread-allocator-block-size=16777216"
+
+useUnityBridge.ts:184 [Unity]     "memorysetup-cache-allocator-block-size=4194304"
+
+useUnityBridge.ts:184 [Unity]     "memorysetup-typetree-allocator-block-size=2097152"
+
+useUnityBridge.ts:184 [Unity]     "memorysetup-profiler-bucket-allocator-granularity=16"
+
+useUnityBridge.ts:184 [Unity]     "memorysetup-profiler-bucket-allocator-bucket-count=8"
+
+useUnityBridge.ts:184 [Unity]     "memorysetup-profiler-bucket-allocator-block-size=4194304"
+
+useUnityBridge.ts:184 [Unity]     "memorysetup-profiler-bucket-allocator-block-count=1"
+
+useUnityBridge.ts:184 [Unity]     "memorysetup-profiler-allocator-block-size=16777216"
+
+useUnityBridge.ts:184 [Unity]     "memorysetup-profiler-editor-allocator-block-size=1048576"
+
+useUnityBridge.ts:184 [Unity]     "memorysetup-temp-allocator-size-main=4194304"
+
+useUnityBridge.ts:184 [Unity]     "memorysetup-job-temp-allocator-block-size=2097152"
+
+useUnityBridge.ts:184 [Unity]     "memorysetup-job-temp-allocator-block-size-background=1048576"
+
+useUnityBridge.ts:184 [Unity]     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+
+useUnityBridge.ts:184 [Unity] [PhysX] Initialized SinglethreadedTaskDispatcher.
+
+useUnityBridge.ts:184 [Unity] Loading player data from data.unity3d
+
+useUnityBridge.ts:184 [Unity] Initialize engine version: 2022.3.53f1 (df4e529d20d3)
+
+useUnityBridge.ts:184 [Unity] Creating WebGL 2.0 context.
+useUnityBridge.ts:184 [Unity] Renderer: WebKit WebGL
+
+useUnityBridge.ts:184 [Unity] Vendor:   WebKit
+
+useUnityBridge.ts:184 [Unity] Version:  OpenGL ES 3.0 (WebGL 2.0 (OpenGL ES 3.0 Chromium))
+
+useUnityBridge.ts:184 [Unity] GLES:     3
+
+useUnityBridge.ts:184 [Unity]  EXT_clip_control EXT_color_buffer_float EXT_color_buffer_half_float EXT_conservative_depth EXT_depth_clamp EXT_disjoint_timer_query_webgl2 EXT_float_blend EXT_polygon_offset_clamp EXT_render_snorm EXT_texture_compression_bptc EXT_texture_compression_rgtc EXT_texture_filter_anisotropic EXT_texture_mirror_clamp_to_edge EXT_texture_norm16 KHR_parallel_shader_compile NV_shader_noperspective_interpolation OES_draw_buffers_indexed OES_sample_variables OES_shader_multisample_interpolation OES_texture_float_linear WEBGL_blend_func_extended WEBGL_clip_cull_distance WEBGL_compressed_texture_astc WEBGL_compressed_texture_etc WEBGL_compressed_texture_etc1 WEBGL_compressed_texture_pvrtc WEBGL_compressed_texture_s3tc WEBGL_compressed_texture_s3tc_srgb WEBGL_debug_renderer_info WEBGL_debug_shaders WEBGL_lose_context WEBGL_multi_draw WEBGL_polygon_mode WEBGL_provoking_vertex WEBGL_render_shared_exponent WEBGL_stencil_texturing GL_EXT_clip_control GL_EXT_color_buffer_float GL_EXT_color_buffer_half_float GL_EXT_conservative_
+
+useUnityBridge.ts:184 [Unity] depth GL_EXT_depth_clamp GL_EXT_disjoint_timer_query_webgl2 GL_EXT_float_blend GL_EXT_polygon_offset_clamp GL_EXT_render_snorm GL_EXT_texture_compression_bptc GL_EXT_texture_compression_rgtc GL_EXT_texture_filter_anisotropic GL_EXT_texture_mirror_clamp_to_edge GL_EXT_texture_norm16 GL_KHR_parallel_shader_compile GL_NV_shader_noperspective_interpolation GL_OES_draw_buffers_indexed GL_OES_sample_variables GL_OES_shader_multisample_interpolation GL_OES_texture_float_linear GL_WEBGL_blend_func_extended GL_WEBGL_clip_cull_distance GL_WEBGL_compressed_texture_astc GL_WEBGL_compressed_texture_etc GL_WEBGL_compressed_texture_etc1 GL_WEBGL_compressed_texture_pvrtc GL_WEBGL_compressed_texture_s3tc GL_WEBGL_compressed_texture_s3tc_srgb GL_WEBGL_debug_renderer_info GL_WEBGL_debug_shaders GL_WEBGL_lose_context GL_WEBGL_multi_draw GL_WEBGL_polygon_mode GL_WEBGL_provoking_vertex GL_WEBGL_render_shared_exponent GL_WEBGL_stencil_texturing
+
+useUnityBridge.ts:184 [Unity] OPENGL LOG: Creating OpenGL ES 3.0 graphics device ; Context level  <OpenGL ES 3.0> ; Context handle 1
+
+useUnityBridge.ts:184 [Unity] Input Manager initialize...
+
+useUnityBridge.ts:184 [Unity] PlatformGetStacktrace
+
+useUnityBridge.ts:185 [Unity] Shader 'Reallusion/Amplify/RL_SkinShader_Variants_3D' uses 33 texture parameters, more than the 32 supported by the current graphics device.
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[55282]:0x1231872
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[39272]:0xa54ec8
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[50628]:0x1101418
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[50624]:0x110017c
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[49265]:0x10581cb
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[49266]:0x105c8e8
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[52116]:0x1193a18
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[52164]:0x11a077d
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[48740]:0xfca003
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[48751]:0xfcb4b2
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[48763]:0xfcc603
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[48764]:0xfcc7b2
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[55404]:0x12599ae
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[55410]:0x125a062
+    at Module._main (https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.framework.js.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=ff376d75a3ace31a0437f0f69ad68e884d3d6df2cf7c7
+
+
+handleMessage @ useUnityBridge.ts:185
+useUnityBridge.ts:184 [Unity] PlatformGetStacktrace
+
+useUnityBridge.ts:185 [Unity] Shader 'Reallusion/Amplify/RL_SkinShader_Variants_3D' uses 34 texture parameters, more than the 32 supported by the current graphics device.
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[55282]:0x1231872
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[39272]:0xa54ec8
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[50628]:0x1101418
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[50624]:0x110017c
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[49265]:0x10581cb
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[49266]:0x105c8e8
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[52116]:0x1193a18
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[52164]:0x11a077d
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[48740]:0xfca003
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[48751]:0xfcb4b2
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[48763]:0xfcc603
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[48764]:0xfcc7b2
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[55404]:0x12599ae
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[55410]:0x125a062
+    at Module._main (https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.framework.js.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=ff376d75a3ace31a0437f0f69ad68e884d3d6df2cf7c7
+
+
+handleMessage @ useUnityBridge.ts:185
+useUnityBridge.ts:184 [Unity] [PhysX] Initialized SinglethreadedTaskDispatcher.
+
+useUnityBridge.ts:184 [Unity] UnloadTime: 2.800000 ms
+
+useUnityBridge.ts:184 [Unity] [Unity] Instance created successfully
+useUnityBridge.ts:184 [Unity] [Unity] ⏰ Calling OnUnityReady directly...
+useUnityBridge.ts:184 [Unity] [Unity] Avatar instance ready
+useUnityBridge.ts:184 [Unity] [Unity] 🔓 Attempting audio unlock for phoneme lip-sync...
+useUnityBridge.ts:184 [Unity] [Unity] 🔍 AudioContext state: running
+useUnityBridge.ts:184 [Unity] [Unity] ✅ AudioContext already running - audio unlocked!
+useUnityBridge.ts:172 [Unity Bridge] Audio unlocked successfully ✅
+useUnityBridge.ts:184 [Unity] [Unity] Handshake complete, notifying React...
+useUnityBridge.ts:165 [Unity Bridge] Unity is ready!
+UnityAvatar.tsx:89 [Unity Avatar] Avatar ready!
+UnityAvatarContext.tsx:34 [Unity Context] ✅ Avatar ready globally!
+UnityAvatar.tsx:110 [Unity Avatar] Audio unlocked detected, notifying parent
+UnityAvatarContext.tsx:80 [Unity Context] 🔊 Audio unlocked!
+UnityAvatar.tsx:110 [Unity Avatar] Audio unlocked detected, notifying parent
+UnityAvatarContext.tsx:80 [Unity Context] 🔊 Audio unlocked!
+injected.js:27 [UnityCache] 'https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.data.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=c91c9874e126569637eb0b28acaebfe7aa8905c58996b9504531a0faf9f04f95&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject' successfully downloaded and stored in the indexedDB cache
+useUnityBridge.ts:184 [Unity] [UnityCache] 'https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.data.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=c91c9874e126569637eb0b28acaebfe7aa8905c58996b9504531a0faf9f04f95&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject' successfully downloaded and stored in the indexedDB cache
+useUnityBridge.ts:76 [Unity Bridge] Already initialized, skipping handshake
+useUnityBridge.ts:76 [Unity Bridge] Already initialized, skipping handshake
+injected.js:27 PlatformGetStacktrace
+
+injected.js:27 -------- Shader Reallusion/Amplify/RL_SkinShader_Variants_3D
+-------- GLSL link error: FRAGMENT shader texture image units count exceeds MAX_TEXTURE_IMAGE_UNITS(16)
+
+
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[55282]:0x1231872
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[51315]:0x11571ea
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[51358]:0x115b3a0
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[51614]:0x11741b2
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[41076]:0xb15318
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[50687]:0x11076e5
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[41057]:0xb11f7e
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[49396]:0x107265e
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[41119]:0xb2809d
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[41137]:0xb2c4ba
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[51710]:0x1178d60
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[41138]:0xb2f9b2
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[49180]:0x1042e1c
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[49087]:0x102d87d
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-
+
+
+(anonymous) @ injected.js:27
+injected.js:27 Note: Creation of internal variant of shader 'Reallusion/Amplify/RL_SkinShader_Variants_3D' failed.
+
+useUnityBridge.ts:184 [Unity] PlatformGetStacktrace
+
+useUnityBridge.ts:185 [Unity] -------- Shader Reallusion/Amplify/RL_SkinShader_Variants_3D
+-------- GLSL link error: FRAGMENT shader texture image units count exceeds MAX_TEXTURE_IMAGE_UNITS(16)
+
+
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[55282]:0x1231872
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[51315]:0x11571ea
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[51358]:0x115b3a0
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[51614]:0x11741b2
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[41076]:0xb15318
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[50687]:0x11076e5
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[41057]:0xb11f7e
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[49396]:0x107265e
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[41119]:0xb2809d
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[41137]:0xb2c4ba
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[51710]:0x1178d60
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[41138]:0xb2f9b2
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[49180]:0x1042e1c
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject:wasm-function[49087]:0x102d87d
+    at https://doc-sathi.s3.ap-south-1.amazonaws.com/unity-assets/Build.wasm.gz?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAXJWVZWH23Q7F3MP3%2F20251011%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251011T073845Z&X-Amz-Expires=3600&X-Amz-Signature=e6c967f9a420e66d8d8c2a6a32bc194761f06862ab18319057f5da1362065ee0&X-
+
+
+handleMessage @ useUnityBridge.ts:185
+useUnityBridge.ts:184 [Unity] Note: Creation of internal variant of shader 'Reallusion/Amplify/RL_SkinShader_Variants_3D' failed.
+
+useUnityBridge.ts:121 [Unity Bridge] Rejected message from non-iframe source
+handleMessage @ useUnityBridge.ts:121
+SmartTTSQueue.ts:231 [TTS Queue] 🧹 Clearing queue: Object
+useVoiceTutor.ts:693 [Smart TTS Queue] 🧹 Queue cleared - Avatar closed
+useVoiceTutor.ts:697 [Smart TTS Queue] 📊 Final metrics: Object
+TutorSession.tsx:103 [TutorSession] 🚀 Connecting WebSocket for chat: e3e07551-9ead-4d26-b9f3-7b0a80a6fbba
+TutorSession.tsx:835 [TTS] 🧹 Chat changed, clearing lastPlayedRef
+TutorSession.tsx:868 [TTS] 🛑 Avatar minimized - stopping audio
+TutorSession.tsx:846 [TTS] 🛑 Stopping all audio playback
+TutorSession.tsx:860 [TTS] 🛑 Stopping Unity avatar audio
+injected.js:27 [Unity] 📩 Message received: STOP_AUDIO | unityInstance ready: true | audioUnlocked: true
+injected.js:27 SendMessage: object AvatarController does not have receiver for function StopAudio!
+
+injected.js:27 [Unity] Audio stopped (HTML5 + Unity)
+injected.js:27 [Unity] 📩 Message received: STOP_AUDIO | unityInstance ready: true | audioUnlocked: true
+injected.js:27 SendMessage: object AvatarController does not have receiver for function StopAudio!
+
+injected.js:27 [Unity] Audio stopped (HTML5 + Unity)
+useUnityBridge.ts:184 [Unity] [Unity] 📩 Message received: STOP_AUDIO | unityInstance ready: true | audioUnlocked: true
+useUnityBridge.ts:184 [Unity] SendMessage: object AvatarController does not have receiver for function StopAudio!
+
+useUnityBridge.ts:184 [Unity] [Unity] Audio stopped (HTML5 + Unity)
+useUnityBridge.ts:184 [Unity] [Unity] 📩 Message received: STOP_AUDIO | unityInstance ready: true | audioUnlocked: true
+useUnityBridge.ts:184 [Unity] SendMessage: object AvatarController does not have receiver for function StopAudio!
+
+useUnityBridge.ts:184 [Unity] [Unity] Audio stopped (HTML5 + Unity)
+AvatarContainer.tsx:55 [Avatar Container] 🎭 Component mounted! Initial viewState: minimized
+AvatarContainer.tsx:56 [Avatar State] 🎭 Initial state: CLOSED | Can accept TTS: false
+useAvatarState.ts:60 [Avatar State] ❌ Invalid transition: Object
+(anonymous) @ useAvatarState.ts:60
+AvatarContainer.tsx:64 [Avatar State] 🎭 → CLOSED (minimized)
+AvatarContainer.tsx:103 [Avatar Container] 🔍 viewState changed to: minimized
+AvatarContainer.tsx:104 [Avatar Container] 🆕 CODE VERSION: 2025-10-10-FALLBACK-FIX
+TutorSession.tsx:906 [TTS] ⏳ Avatar minimized - TTS will play when avatar opens...
+AvatarContainer.tsx:123 [Avatar] 👻 Unity HIDDEN (minimized - bubble shows instead)
+useVoiceTutor.ts:499 [VOICE] WebSocket connected
+AvatarContainer.tsx:259 [Avatar Container] 🔘 Bubble clicked! Expanding to half...
+useAvatarState.ts:75 [Avatar State] ✅ Transition: Object
+useAvatarState.ts:123 [Avatar State] ⚠️ WebSocket not available for state sync
+notifyServerStateChange @ useAvatarState.ts:123
+AvatarContainer.tsx:68 [Avatar State] 🎭 → LOADING (opening avatar)
+AvatarContainer.tsx:103 [Avatar Container] 🔍 viewState changed to: half
+AvatarContainer.tsx:104 [Avatar Container] 🆕 CODE VERSION: 2025-10-10-FALLBACK-FIX
+useAvatarState.ts:60 [Avatar State] ❌ Invalid transition: Object
+(anonymous) @ useAvatarState.ts:60
+AvatarContainer.tsx:68 [Avatar State] 🎭 → LOADING (opening avatar)
+TutorSession.tsx:885 [TTS] ✅ Avatar VISIBLE - Auto-playing with lip-sync: greeting-1760168346186
+TutorSession.tsx:886 [TTS] Chat mode: tutor - Will use PHONEME TTS
+TutorSession.tsx:899 [TTS] No SSML found, using fallback playAudio
+TutorSession.tsx:300 [TTS] playAudio called for message: greeting-1760168346186
+TutorSession.tsx:322 [TTS] Setting playing audio to: greeting-1760168346186
+TutorSession.tsx:325 [TTS] 🚀 CODE VERSION: 2025-10-09-PHONEME-FINAL 🚀
+TutorSession.tsx:326 [TTS] Fetching emotion-based TTS for text: Good morning Vakta! Perfect time for learning! 🌅
+...
+TutorSession.tsx:331 [TTS] tutorSession exists: true chat.mode: tutor isOptimizedSession: true
+TutorSession.tsx:338 [TTS] Endpoint: /api/tutor/optimized/session/tts-with-phonemes
+AvatarContainer.tsx:187 [Avatar] ❌ Half panel [data-half-panel] not found! Using FIXED fallback
+positionUnity @ AvatarContainer.tsx:187
+AvatarContainer.tsx:206 [Avatar] ✅ Unity FALLBACK - Height: calc(100vh - 48px) (accounting for 48px control bar)
+injected.js:27 Performance Warning: Recreating Offscreen FBO (2880x1624 => 960x1528)
+
+HalfPanel.tsx:39 [Half Panel] Unity state: Object
+useUnityBridge.ts:184 [Unity] Performance Warning: Recreating Offscreen FBO (2880x1624 => 960x1528)
+
+useAvatarState.ts:75 [Avatar State] ✅ Transition: Object
+useAvatarState.ts:123 [Avatar State] ⚠️ WebSocket not available for state sync
+notifyServerStateChange @ useAvatarState.ts:123
+AvatarContainer.tsx:74 [Avatar State] 🎭 → READY (Unity loaded) | Can accept TTS: true
+useAvatarState.ts:60 [Avatar State] ❌ Invalid transition: Object
+(anonymous) @ useAvatarState.ts:60
+AvatarContainer.tsx:68 [Avatar State] 🎭 → LOADING (opening avatar)
+useAvatarState.ts:60 [Avatar State] ❌ Invalid transition: Object
+(anonymous) @ useAvatarState.ts:60
+AvatarContainer.tsx:74 [Avatar State] 🎭 → READY (Unity loaded) | Can accept TTS: true
+api/tutor/optimized/session/tts-with-phonemes:1  Failed to load resource: the server responded with a status of 400 (Bad Request)
+TutorSession.tsx:353 [TTS] Response status: 400
+TutorSession.tsx:555 [TTS] Error in playAudio: Error: Failed to generate speech: 400
+    at playAudio (TutorSession.tsx:355:15)
+playAudio @ TutorSession.tsx:555
+TutorSession.tsx:167 [TutorSession] Sending text query via WebSocket: Hey, hello, hi, how are you?
+useVoiceTutor.ts:676 [TEXT QUERY] Sent: "Hey, hello, hi, how are you?..."
+chunk-RPCDYKBN.js?v=071a956e:521 Warning: Encountered two children with the same key, `temp-1760168364168`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+    at div
+    at div
+    at div
+    at TutorSession (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/components/tutor/TutorSession.tsx?t=1760168145945:51:40)
+    at Tutor (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/pages/Tutor.tsx?t=1760168145945:28:49)
+    at Route (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/wouter.js?v=071a956e:191:16)
+    at Switch (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/wouter.js?v=071a956e:247:17)
+    at main
+    at div
+    at div
+    at AppLayout (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/components/layout/AppLayout.tsx:41:37)
+    at UnityAvatarProvider (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/contexts/UnityAvatarContext.tsx:21:39)
+    at Router (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/App.tsx?t=1760168145945&v=nf9Ib0y8Y-uAUvILKlQzt:46:42)
+    at OverlayProvider (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/lib/useOverlay.tsx:20:35)
+    at QueryClientProvider (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/@tanstack_react-query.js?v=071a956e:2805:3)
+    at App
+printWarning @ chunk-RPCDYKBN.js?v=071a956e:521
+chunk-RPCDYKBN.js?v=071a956e:521 Warning: Encountered two children with the same key, `temp-1760168364168`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+    at div
+    at div
+    at div
+    at TutorSession (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/components/tutor/TutorSession.tsx?t=1760168145945:51:40)
+    at Tutor (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/pages/Tutor.tsx?t=1760168145945:28:49)
+    at Route (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/wouter.js?v=071a956e:191:16)
+    at Switch (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/wouter.js?v=071a956e:247:17)
+    at main
+    at div
+    at div
+    at AppLayout (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/components/layout/AppLayout.tsx:41:37)
+    at UnityAvatarProvider (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/contexts/UnityAvatarContext.tsx:21:39)
+    at Router (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/App.tsx?t=1760168145945&v=nf9Ib0y8Y-uAUvILKlQzt:46:42)
+    at OverlayProvider (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/lib/useOverlay.tsx:20:35)
+    at QueryClientProvider (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/@tanstack_react-query.js?v=071a956e:2805:3)
+    at App
+printWarning @ chunk-RPCDYKBN.js?v=071a956e:521
+chunk-RPCDYKBN.js?v=071a956e:521 Warning: Encountered two children with the same key, `temp-1760168364168`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+    at div
+    at div
+    at div
+    at TutorSession (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/components/tutor/TutorSession.tsx?t=1760168145945:51:40)
+    at Tutor (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/pages/Tutor.tsx?t=1760168145945:28:49)
+    at Route (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/wouter.js?v=071a956e:191:16)
+    at Switch (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/wouter.js?v=071a956e:247:17)
+    at main
+    at div
+    at div
+    at AppLayout (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/components/layout/AppLayout.tsx:41:37)
+    at UnityAvatarProvider (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/contexts/UnityAvatarContext.tsx:21:39)
+    at Router (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/App.tsx?t=1760168145945&v=nf9Ib0y8Y-uAUvILKlQzt:46:42)
+    at OverlayProvider (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/lib/useOverlay.tsx:20:35)
+    at QueryClientProvider (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/@tanstack_react-query.js?v=071a956e:2805:3)
+    at App
+printWarning @ chunk-RPCDYKBN.js?v=071a956e:521
+chunk-RPCDYKBN.js?v=071a956e:521 Warning: Encountered two children with the same key, `temp-1760168364168`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+    at div
+    at div
+    at div
+    at TutorSession (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/components/tutor/TutorSession.tsx?t=1760168145945:51:40)
+    at Tutor (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/pages/Tutor.tsx?t=1760168145945:28:49)
+    at Route (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/wouter.js?v=071a956e:191:16)
+    at Switch (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/wouter.js?v=071a956e:247:17)
+    at main
+    at div
+    at div
+    at AppLayout (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/components/layout/AppLayout.tsx:41:37)
+    at UnityAvatarProvider (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/contexts/UnityAvatarContext.tsx:21:39)
+    at Router (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/App.tsx?t=1760168145945&v=nf9Ib0y8Y-uAUvILKlQzt:46:42)
+    at OverlayProvider (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/src/lib/useOverlay.tsx:20:35)
+    at QueryClientProvider (https://79655a1e-fb71-4ac0-8389-f06c0b6da9d3-00-msqe3cvddlof.picard.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/@tanstack_react-query.js?v=071a956e:2805:3)
+    at App
+printWarning @ chunk-RPCDYKBN.js?v=071a956e:521
+useVoiceTutor.ts:443 [TEXT QUERY] 📝 Chunk received: "Good morning ..."
+useVoiceTutor.ts:443 [TEXT QUERY] 📝 Chunk received: "😊 I'm glad to see your enthusiasm ..."
+useVoiceTutor.ts:443 [TEXT QUERY] 📝 Chunk received: "Today, we will be diving into the fascinating topi..."
+useVoiceTutor.ts:443 [TEXT QUERY] 📝 Chunk received: "It's an essential concept in science, especially f..."
+useVoiceTutor.ts:443 [TEXT QUERY] 📝 Chunk received: "Are you ready to begin ..."
+useVoiceTutor.ts:461 [TEXT QUERY] ✅ Response complete - Emotion: neutral, Phase: greeting
+TutorSession.tsx:885 [TTS] ✅ Avatar VISIBLE - Auto-playing with lip-sync: 8596d40d-fe3d-43a7-ad37-7416b553bf29
+TutorSession.tsx:886 [TTS] Chat mode: tutor - Will use PHONEME TTS
+TutorSession.tsx:899 [TTS] No SSML found, using fallback playAudio
+TutorSession.tsx:300 [TTS] playAudio called for message: 8596d40d-fe3d-43a7-ad37-7416b553bf29
+TutorSession.tsx:322 [TTS] Setting playing audio to: 8596d40d-fe3d-43a7-ad37-7416b553bf29
+TutorSession.tsx:325 [TTS] 🚀 CODE VERSION: 2025-10-09-PHONEME-FINAL 🚀
+TutorSession.tsx:326 [TTS] Fetching emotion-based TTS for text: Good morning Vakta! Perfect time for learning! 🌅
+...
+TutorSession.tsx:331 [TTS] tutorSession exists: true chat.mode: tutor isOptimizedSession: true
+TutorSession.tsx:338 [TTS] Endpoint: /api/tutor/optimized/session/tts-with-phonemes
+api/tutor/optimized/session/tts-with-phonemes:1  Failed to load resource: the server responded with a status of 400 (Bad Request)
+TutorSession.tsx:353 [TTS] Response status: 400
+TutorSession.tsx:555 [TTS] Error in playAudio: Error: Failed to generate speech: 400
+    at playAudio (TutorSession.tsx:355:15)
+playAudio @ TutorSession.tsx:555
