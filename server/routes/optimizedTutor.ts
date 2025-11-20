@@ -15,6 +15,7 @@ import { DynamicPromptEngine } from '../services/DynamicPromptEngine';
 import { ResponseValidator } from '../services/ResponseValidator';
 import { performanceOptimizer, metricsTracker } from '../services/PerformanceOptimizer';
 import type { IntentResult } from '../types/intents';
+import { TTSTextProcessor } from '../utils/tts-text-processor';
 
 // Initialize new services
 const languageDetector = new LanguageDetectionEngine();
@@ -72,8 +73,8 @@ optimizedTutorRouter.post('/ask', async (req, res) => {
       metadata: {
         speakSSML: dualOutput.speak_ssml,
         speakMeta: dualOutput.speak_meta,
-        source: dualOutput.metadata?.source || 'ai'
-      }
+        source: (dualOutput.metadata?.source || 'ai') as string
+      } as any
     });
     
     console.log(`[TUTOR ASK DUAL] ✅ Generated dual output for chat ${chatId}`);
@@ -115,7 +116,7 @@ optimizedTutorRouter.post('/ask-stream', async (req, res) => {
     let terminalEventSent = false; // Track if terminal event (complete/error) was sent
     
     try {
-      const result = await optimizedAI.generateStreamingResponse(query, context, (chunk, meta) => {
+      const result = await optimizedAI.generateStreamingResponse(query, context, '', (chunk: string, meta?: any) => {
         // Service now sends typed events: chunk, complete, error
         if (meta?.type === 'complete') {
           // Completion event from service
@@ -330,14 +331,14 @@ optimizedTutorRouter.post('/session/start', async (req, res) => {
           speakSSML,
           speakMeta: {
             persona: session.personaId as 'Priya' | 'Amit',
-            language: session.language as 'hi' | 'en' | 'hinglish',
+            language: (language || 'en') as 'hi' | 'en' | 'hinglish',
             emotion: template.emotion
           },
           personaId: session.personaId,
           emotion: template.emotion,
           phase: 'greeting',
           isGreeting: true
-        }
+        } as any
       });
     }
     
@@ -520,7 +521,7 @@ optimizedTutorRouter.post('/session/ask', async (req, res) => {
           devanagariCount: langDetection.analysis.lexical.devanagariCount,
           hindiWords: langDetection.analysis.lexical.hindiWords.length,
           englishWords: langDetection.analysis.lexical.englishWords.length
-        }
+        } as any
       });
     }
     
@@ -529,6 +530,7 @@ optimizedTutorRouter.post('/session/ask', async (req, res) => {
       chatId,
       role: 'user',
       content: query,
+      tool: null,
       metadata: {
         intent: intentResult.intent,
         intentConfidence: intentResult.confidence,
@@ -538,7 +540,7 @@ optimizedTutorRouter.post('/session/ask', async (req, res) => {
         detectedLanguage: detectedLang,
         languageConfidence: langDetection?.confidence,
         languageDetectionTime: langDetectionTime
-      }
+      } as any
     });
     
     // 🔥 GENERATE DYNAMIC CONTEXT-AWARE PROMPT
@@ -721,7 +723,7 @@ Catchphrases: ${persona.personality.catchphrases.slice(0, 2).join(', ')}
       metadata: {
         detectedLanguage: validation.layers.languageMatch.detectedLanguage,
         wordCount: finalResponse.split(/\s+/).length
-      }
+      } as any
     });
     
     // Store AI message with hint metadata + validation
@@ -729,6 +731,7 @@ Catchphrases: ${persona.personality.catchphrases.slice(0, 2).join(', ')}
       chatId,
       role: 'assistant',
       content: finalResponse,
+      tool: null,
       metadata: {
         model: result.model,
         cost: result.cost,
@@ -755,8 +758,8 @@ Catchphrases: ${persona.personality.catchphrases.slice(0, 2).join(', ')}
           aiGeneration: aiGenerationTime,
           validation: validationTime,
           total: langDetectionTime + aiGenerationTime + validationTime
-        }
-      }
+        } as any
+      } as any
     });
     
     // Get current chat messages to check if should auto-advance
@@ -883,7 +886,7 @@ optimizedTutorRouter.post('/session/ask-stream', async (req, res) => {
           devanagariCount: langDetection.analysis.lexical.devanagariCount,
           hindiWords: langDetection.analysis.lexical.hindiWords.length,
           englishWords: langDetection.analysis.lexical.englishWords.length
-        }
+        } as any
       });
     }
     
@@ -961,7 +964,7 @@ optimizedTutorRouter.post('/session/ask-stream', async (req, res) => {
           emotionConfidence: emotionResult.confidence,
           detectedLanguage: detectedLang,
           languageConfidence: langDetection?.confidence || 0
-        }
+        } as any
       });
       
       // 🔥 STEP 5: GENERATE AI RESPONSE WITH STREAMING
@@ -970,7 +973,7 @@ optimizedTutorRouter.post('/session/ask-stream', async (req, res) => {
       let aiCost = 0;
       let aiCached = false;
       
-      await optimizedAI.generateStreamingResponse(query, systemPrompt, (chunk, meta) => {
+      await optimizedAI.generateStreamingResponse(query, systemPrompt, '', (chunk: string, meta?: any) => {
         // Accumulate response and metadata
         if (meta?.type !== 'complete' && meta?.type !== 'error') {
           fullResponse += chunk;
@@ -1068,7 +1071,7 @@ optimizedTutorRouter.post('/session/ask-stream', async (req, res) => {
               validation: validationTime,
               total: langDetectionTime + aiGenerationTime + validationTime
             }
-          }
+          } as any
         });
         
         // 💾 NOW LOG VALIDATION RESULTS WITH ACTUAL MESSAGE ID
@@ -1092,7 +1095,7 @@ optimizedTutorRouter.post('/session/ask-stream', async (req, res) => {
             metadata: {
               detectedLanguage: validation.layers.languageMatch.detectedLanguage,
               wordCount: fullResponse.split(/\s+/).length
-            }
+            } as any
           });
         }
       }
@@ -1233,14 +1236,30 @@ optimizedTutorRouter.post('/session/tts-with-phonemes', async (req, res) => {
     // If 'text' is provided, convert it to SSML
     const { sanitizeSSML } = await import('../utils/ssmlUtils');
     let ssml = ssmlParam;
-    
+
     if (!ssml && textParam) {
-      // Convert plain text to SSML
-      const plainText = textParam.trim()
-        .replace(/[*_#`]/g, '') // Remove markdown
-        .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1'); // Convert links
-      ssml = sanitizeSSML(`<speak>${plainText}</speak>`);
+      // Convert plain text to SSML with proper cleaning
+      // 🧹 CLEAN TEXT: Remove emojis, special chars, normalize for natural TTS
+      const cleanedText = TTSTextProcessor.processForTTSLite(textParam);
+
+      if (textParam !== cleanedText) {
+        console.log('[TTS ENDPOINT] 🧹 Original:', textParam.substring(0, 80));
+        console.log('[TTS ENDPOINT] 🧹 Cleaned:', cleanedText.substring(0, 80));
+      }
+
+      ssml = sanitizeSSML(`<speak>${cleanedText}</speak>`);
       console.log('[TTS ENDPOINT] ✅ Converted text to SSML:', ssml.substring(0, 50));
+    } else if (ssml) {
+      // 🧹 CLEAN SSML: Extract text from SSML, clean it, rebuild SSML
+      const textContent = ssml.replace(/<[^>]+>/g, ''); // Extract text from tags
+      const cleanedText = TTSTextProcessor.processForTTSLite(textContent);
+
+      if (textContent !== cleanedText) {
+        console.log('[TTS ENDPOINT] 🧹 SSML Original:', textContent.substring(0, 80));
+        console.log('[TTS ENDPOINT] 🧹 SSML Cleaned:', cleanedText.substring(0, 80));
+        // Rebuild SSML with cleaned text (preserve prosody/break tags structure)
+        ssml = sanitizeSSML(`<speak>${cleanedText}</speak>`);
+      }
     }
     
     console.log('[TTS ENDPOINT] Extracted - chatId:', chatId, 'ssml:', ssml?.substring(0, 50), 'persona:', persona, 'language:', language);
@@ -1335,7 +1354,7 @@ optimizedTutorRouter.post('/session/tts-with-phonemes', async (req, res) => {
         generationTime: genTime,
         audioSize: audioBuffer.length,
         phonemeCount: phonemes.length,
-      }
+      } as any
     });
   } catch (error) {
     console.error('[TTS+PHONEMES SSML] Error:', error);

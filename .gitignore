@@ -20,6 +20,11 @@ cookies.txt
 *.p12
 *.pfx
 
+# Google Cloud credentials
+credentials/*.json
+!credentials/README.md
+!credentials/.gitkeep
+
 # Large files - videos, recordings
 *.mov
 *.mp4

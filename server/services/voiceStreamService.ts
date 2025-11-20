@@ -21,6 +21,8 @@ import { ttsMetrics } from './ttsMetrics';
 import { voiceService } from './voiceService';
 import { mapPollyVisemesToUnityPhonemes } from '../utils/visemeMapping';
 import { avatarStateService } from './avatarStateService';
+import { TTSTextProcessor } from '../utils/tts-text-processor';
+import { ttsRouter } from './tts';
 
 // Initialize AI Tutor services
 const languageDetector = new LanguageDetectionEngine();
@@ -428,9 +430,9 @@ export class VoiceStreamService {
         };
 
         ws.send(JSON.stringify(chunkMsg));
-        
-        // Small delay between chunks for smoother streaming
-        await new Promise(resolve => setTimeout(resolve, 50));
+
+        // 🚀 OPTIMIZATION: Reduced delay for faster streaming (10ms instead of 50ms)
+        await new Promise(resolve => setTimeout(resolve, 10));
       }
 
       // Send TTS end notification
@@ -663,37 +665,59 @@ export class VoiceStreamService {
     },
     ttsInFlightMap?: Map<string, Promise<void>>  // 🔥 ATOMIC: Track in-flight TTS promises
   ): Promise<void> {
-    const normalizedSentence = sentence.trim();
-    
-    // 🔥 ATOMIC DEDUP: Check if sentence is already being processed or was processed
-    if (ttsInFlightMap) {
-      if (ttsInFlightMap.has(normalizedSentence)) {
-        console.log(`[TTS DEDUP] ⚠️ Skipping duplicate TTS (already in-flight or done): "${normalizedSentence.substring(0, 40)}..."`);
-        return; // Exit immediately - sentence already processing/done!
-      }
-      
-      // 🔥 CRITICAL: Store promise in Map IMMEDIATELY (before any async work)
-      // This makes the check atomic and prevents race conditions!
-      const ttsPromise = this.executeTTSGeneration(
-        ws,
-        sentence,
-        sequenceNumber,
-        isLast,
-        voiceOptions
-      );
-      
-      ttsInFlightMap.set(normalizedSentence, ttsPromise);
-      
-      try {
-        await ttsPromise;
-      } catch (error) {
-        console.error(`[TTS ERROR] Failed for sentence: "${normalizedSentence.substring(0, 40)}..."`, error);
-        // Keep in map to prevent retries on error
-      }
-      
+    // 🔥 CRITICAL: Clean and normalize sentence for deduplication
+    // Remove emojis, trailing punctuation, extra whitespace
+    const cleanedSentence = sentence.trim()
+      .replace(/[\u{1F600}-\u{1F64F}]|[\u{1F300}-\u{1F5FF}]|[\u{1F680}-\u{1F6FF}]|[\u{1F1E0}-\u{1F1FF}]|[\u{2600}-\u{26FF}]|[\u{2700}-\u{27BF}]/gu, '')
+      .replace(/[।.!?]+$/g, '')
+      .replace(/\s+/g, ' ')
+      .trim()
+      .toLowerCase();
+
+    // Skip empty sentences
+    if (!cleanedSentence || cleanedSentence.length < 2) {
+      console.log(`[TTS DEDUP] ⚠️ Skipping empty/too short sentence: "${sentence}"`);
       return;
     }
-    
+
+    // 🔥 ATOMIC DEDUP: Check if sentence is already being processed or was processed
+    if (ttsInFlightMap) {
+      if (ttsInFlightMap.has(cleanedSentence)) {
+        console.log(`[TTS DEDUP] ⚠️ Skipping duplicate TTS (already in-flight or done): "${cleanedSentence.substring(0, 40)}..."`);
+        return; // Exit immediately - sentence already processing/done!
+      }
+
+      // 🔥 CRITICAL FIX: Create promise AND add to map ATOMICALLY (single synchronous operation)
+      // This prevents race conditions where two simultaneous calls both pass the has() check
+      const ttsPromise = (async () => {
+        try {
+          await this.executeTTSGeneration(
+            ws,
+            sentence,
+            sequenceNumber,
+            isLast,
+            voiceOptions
+          );
+        } catch (error) {
+          console.error(`[TTS ERROR] Failed for sentence: "${cleanedSentence.substring(0, 40)}..."`, error);
+          // Don't remove from map on error - prevents retry spam
+          throw error;
+        } finally {
+          // 🎯 CLEANUP: Remove from map after a delay to prevent memory leak
+          // But keep it long enough to catch rapid duplicates (30 seconds)
+          setTimeout(() => {
+            ttsInFlightMap.delete(cleanedSentence);
+          }, 30000);
+        }
+      })();
+
+      // 🎯 ATOMIC: Set in map IMMEDIATELY after creating promise (no await between check and set!)
+      ttsInFlightMap.set(cleanedSentence, ttsPromise);
+
+      // Don't await - fire and forget (dedup is already handled)
+      return;
+    }
+
     // Fallback: No map provided, execute directly (shouldn't happen)
     await this.executeTTSGeneration(ws, sentence, sequenceNumber, isLast, voiceOptions);
   }
@@ -717,50 +741,79 @@ export class VoiceStreamService {
       enablePhonemes?: boolean;
     }
   ): Promise<void> {
+    // 🔥 CRITICAL: Check if avatar can still accept TTS
+    if (ws.sessionId && !avatarStateService.canGenerateTTS(ws.sessionId)) {
+      console.log(`[TTS GENERATION] ⏭️ Skipping - Avatar closed/not ready for session ${ws.sessionId}`);
+      return;
+    }
+
     try {
-      
+
       const startTime = Date.now();
-      
+
+      // 🧹 CLEAN TEXT: Remove emojis, special chars, normalize for natural TTS
+      const cleanedSentence = TTSTextProcessor.processForTTSLite(sentence);
+
+      if (sentence !== cleanedSentence) {
+        console.log(`[TTS CLEAN] Original: "${sentence.substring(0, 50)}..."`);
+        console.log(`[TTS CLEAN] Cleaned:  "${cleanedSentence.substring(0, 50)}..."`);
+      }
+
       let audioBuffer: Buffer;
       let phonemes: Array<{time: number; blendshape: string; weight: number}> | undefined;
       let cached = false;
-      
+
       // 🎤 PHASE 1: Generate audio with or without phonemes
       if (voiceOptions.enablePhonemes) {
-        // 🎤 Generate audio + phonemes using Polly synthesizeWithVisemes
+        // 🎤 Generate audio + phonemes using multi-provider TTS router
         console.log(`[PHONEME STREAM] 🎤 Generating audio + phonemes for sentence ${sequenceNumber}...`);
-        
-        const result = await voiceService.synthesizeWithVisemes(sentence, voiceOptions.language);
-        audioBuffer = result.audio;
-        
-        // Map Polly visemes to Unity phonemes
-        phonemes = mapPollyVisemesToUnityPhonemes(result.visemes);
-        
-        console.log(`[PHONEME STREAM] ✅ Generated ${phonemes.length} phonemes for sentence ${sequenceNumber}`);
+
+        const result = await ttsRouter.synthesizeWithPhonemes(
+          cleanedSentence,
+          { languageCode: voiceOptions.language === 'hi' ? 'hi-IN' : 'en-IN' },
+          'avatar' // Use avatar context for best quality
+        );
+
+        audioBuffer = result.audioBuffer;
+
+        // Map visemes/phonemes to Unity phonemes (if available)
+        if (result.phonemes && result.phonemes.length > 0) {
+          phonemes = mapPollyVisemesToUnityPhonemes(result.phonemes);
+        }
+
+        console.log(`[PHONEME STREAM] ✅ Generated ${phonemes?.length || 0} phonemes for sentence ${sequenceNumber} (provider: ${result.provider})`);
       } else {
         // 🚀 Regular TTS without phonemes (check cache first)
         const cachedAudio = await ttsCacheService.get(
-          sentence, 
-          voiceOptions.language, 
-          voiceOptions.emotion, 
+          cleanedSentence,
+          voiceOptions.language,
+          voiceOptions.emotion,
           voiceOptions.personaId
         );
-        
+
         if (cachedAudio) {
           audioBuffer = cachedAudio;
           cached = true;
         } else {
-          // Generate TTS audio
-          audioBuffer = await enhancedVoiceService.synthesize(sentence, voiceOptions);
-          
+          // Generate TTS audio using multi-provider router
+          const result = await ttsRouter.synthesize(
+            cleanedSentence,
+            { languageCode: voiceOptions.language === 'hi' ? 'hi-IN' : 'en-IN' },
+            'quick' // Use quick context for faster responses without phonemes
+          );
+
+          audioBuffer = result.audioBuffer;
+
           // Store in cache for future use
           await ttsCacheService.set(
-            sentence, 
-            voiceOptions.language, 
-            audioBuffer, 
-            voiceOptions.emotion, 
+            cleanedSentence,
+            voiceOptions.language,
+            audioBuffer,
+            voiceOptions.emotion,
             voiceOptions.personaId
           );
+
+          console.log(`[TRUE STREAM] TTS generated by provider: ${result.provider}, cached: ${result.cached}`);
         }
       }
       
@@ -945,7 +998,7 @@ export class VoiceStreamService {
             hintLevel: advanceResult.nextLevel,
             model: hintResponse.model,
             cost: hintResponse.cost
-          }
+          } as any
         });
         
         // Stream hint as TTS
@@ -995,12 +1048,12 @@ export class VoiceStreamService {
           detectedLanguage: detectedLang,
           languageConfidence: langDetection?.confidence || 0,
           voiceInput: true
-        }
+        } as any
       });
 
       // 🔥 STEP 8: TRUE STREAMING - Generate AI response AND TTS in parallel sentence-by-sentence!
       const startAIGeneration = Date.now();
-      
+
       // Send TTS_START to reset client queue state
       const startMsg: TTSStartMessage = {
         type: 'TTS_START',
@@ -1010,16 +1063,19 @@ export class VoiceStreamService {
       };
       ws.send(JSON.stringify(startMsg));
       ws.isTTSActive = true;
-      
+
       // Sentence accumulator and sequence tracking
       let currentSentence = '';
       let fullResponse = '';
       let sentenceIndex = 0;
       const sentenceBoundary = /[।.!?]\s+|[।.!?]$/;
-      
-      // 🔥 Initialize SHARED in-flight Map on WebSocket (tracks active TTS promises to prevent race conditions!)
+
+      // 🔥 CRITICAL: Clear TTS in-flight map for new session to prevent stale duplicates
       if (!ws.ttsInFlightMap) {
         ws.ttsInFlightMap = new Map<string, Promise<void>>();
+      } else {
+        console.log(`[VOICE TUTOR] 🧹 Clearing ${ws.ttsInFlightMap.size} stale TTS promises from previous session`);
+        ws.ttsInFlightMap.clear();
       }
       
       // Voice options for TTS
@@ -1050,15 +1106,15 @@ export class VoiceStreamService {
               const canGenerateTTS = avatarStateService.canGenerateTTS(ws.sessionId || '');
               
               if (canGenerateTTS) {
-                // 🚀 Avatar ready - Generate phoneme TTS for Unity lip-sync
-                await this.generateAndStreamSentenceTTS(
+                // 🚀 OPTIMIZATION: Fire-and-forget for parallel TTS generation (dedup handled by ttsInFlightMap)
+                this.generateAndStreamSentenceTTS(
                   ws,
                   currentSentence.trim(),
                   sentenceIndex,
                   true, // isLast
                   voiceOptions,
                   ws.ttsInFlightMap  // 🔥 Pass SHARED in-flight Map (atomic dedup)
-                );
+                ).catch(err => console.error('[VOICE TUTOR] TTS final sentence error:', err));
               } else {
                 // 📝 Avatar not ready - Send text-only response
                 const textMsg: VoiceMessage = {
@@ -1104,15 +1160,15 @@ export class VoiceStreamService {
                 const canGenerateTTS = avatarStateService.canGenerateTTS(ws.sessionId || '');
                 
                 if (canGenerateTTS) {
-                  // 🚀 Avatar ready - Generate phoneme TTS for Unity lip-sync
-                  await this.generateAndStreamSentenceTTS(
+                  // 🚀 OPTIMIZATION: Fire-and-forget for parallel TTS generation (dedup handled by ttsInFlightMap)
+                  this.generateAndStreamSentenceTTS(
                     ws,
                     sentence,
                     sentenceIndex,
                     false, // not last
                     voiceOptions,
                     ws.ttsInFlightMap  // 🔥 Pass SHARED in-flight Map (atomic dedup)
-                  );
+                  ).catch(err => console.error(`[VOICE TUTOR] TTS sentence ${sentenceIndex} error:`, err));
                 } else {
                   // 📝 Avatar not ready - Send text-only response
                   const textMsg: VoiceMessage = {
@@ -1239,7 +1295,7 @@ export class VoiceStreamService {
             validation: validationTime,
             total: langDetectionTime + aiGenerationTime + validationTime
           }
-        }
+        } as any
       });
 
       console.log(`[VOICE TUTOR] ✅ Complete pipeline finished for session ${ws.sessionId}`);
@@ -1350,7 +1406,7 @@ export class VoiceStreamService {
           detectedLanguage: detectedLang,
           confidence: intentResult.confidence,
           source: 'text_websocket'
-        }
+        } as any
       });
 
       // 🔧 FIX: Fetch conversation history AFTER saving user message
@@ -1369,10 +1425,13 @@ export class VoiceStreamService {
       let fullResponse = '';
       let sentenceIndex = 0;
       let currentSentence = '';
-      
-      // 🔥 Initialize SHARED in-flight Map on WebSocket (tracks active TTS promises to prevent race conditions!)
+
+      // 🔥 CRITICAL: Clear TTS in-flight map for new session to prevent stale duplicates
       if (!ws.ttsInFlightMap) {
         ws.ttsInFlightMap = new Map<string, Promise<void>>();
+      } else {
+        console.log(`[TEXT QUERY] 🧹 Clearing ${ws.ttsInFlightMap.size} stale TTS promises from previous session`);
+        ws.ttsInFlightMap.clear();
       }
 
       await optimizedAI.generateStreamingResponse(
@@ -1564,7 +1623,7 @@ export class VoiceStreamService {
           phase: session.currentPhase,
           source: `text_websocket_${dualOutputSource}`,
           avatarTTS: avatarStateService.canGenerateTTS(ws.sessionId || '')
-        }
+        } as any
       });
 
       console.log(`[TEXT QUERY] ✅ Complete: ${fullResponse.length} chars streamed`);

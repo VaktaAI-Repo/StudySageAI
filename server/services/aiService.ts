@@ -5,6 +5,7 @@ import { aiOrchestrator } from "./aiOrchestrator";
 import { AIProviderType } from "./aiProvider";
 import { agenticRAGService } from "./agenticRAG";
 import { openAIProvider } from "./providers/openai";
+import { detectLanguage } from "./enhanced-docchat-processor";
 
 export class AIServiceManager {
   private async getUserProvider(userId: string): Promise<AIProviderType> {
@@ -93,7 +94,7 @@ export class AIServiceManager {
       mode: 'docchat',
       language,
       title: 'Document Chat',
-      docIds: JSON.stringify(docIds)
+      docIds  // Pass array directly - Drizzle will handle JSON conversion
     });
 
     return chat;
@@ -110,6 +111,17 @@ export class AIServiceManager {
       throw new Error('Chat not found or access denied');
     }
 
+    // Detect language from user message
+    const detectedLang = detectLanguage(message);
+    const languageMap: Record<string, string> = {
+      'english': 'en',
+      'hindi': 'hi',
+      'hinglish': 'hinglish'
+    };
+    const language = languageMap[detectedLang] || chat.language || 'en';
+
+    console.log(`[Language Detection] Query: "${message.substring(0, 50)}..." → Detected: ${detectedLang} → Using: ${language}`);
+
     // Add user message
     await storage.addMessage({
       chatId,
@@ -118,7 +130,7 @@ export class AIServiceManager {
     });
 
     // Get relevant context from documents using Agentic RAG
-    const docIds = chat.docIds 
+    const docIds = chat.docIds
       ? (typeof chat.docIds === 'string' ? JSON.parse(chat.docIds) : chat.docIds)
       : [];
 
@@ -127,7 +139,7 @@ export class AIServiceManager {
       message,
       userId,
       docIds,
-      chat.language || 'en',
+      language, // Use detected language
       onChunk // Pass streaming callback if provided
     );
 

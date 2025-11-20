@@ -885,39 +885,67 @@ export default function TutorSession({ chatId, onEndSession }: TutorSessionProps
   useEffect(() => {
     // 🎯 CRITICAL: Auto-play TTS ONLY when avatar is VISIBLE (not minimized)
     const isAvatarVisible = avatarViewState !== 'minimized';
-    
-    if (messages.length > 0 && chat && avatarIsReady && isAvatarVisible) {
-      const lastMessage = messages[messages.length - 1];
-      
-      if (
-        lastMessage.role === 'assistant' && 
-        lastMessage.id !== lastPlayedRef.current &&
-        !isStreaming
-      ) {
-        console.log('[TTS] ✅ Avatar VISIBLE - Auto-playing with lip-sync:', lastMessage.id);
-        console.log('[TTS] Chat mode:', chat.mode, '- Will use', chat.mode === 'tutor' ? 'PHONEME' : 'REGULAR', 'TTS');
-        lastPlayedRef.current = lastMessage.id;
-        
-        // 🎯 Use SSML-based TTS if available (for tutor mode with phonemes)
-        const ssml = (lastMessage.metadata as any)?.speakSSML;
-        if (ssml) {
-          const persona = (lastMessage.metadata as any)?.speakMeta?.persona || tutorSession?.session?.personaId || 'Priya';
-          const language = (lastMessage.metadata as any)?.speakMeta?.language || chat?.language || 'en';
-          console.log('[TTS] Using SSML auto-play with phonemes');
-          playSSMLAudio(lastMessage.id, ssml, persona, language).catch((err) => {
-            console.log('[TTS] Auto-play blocked, user can click speaker manually', err);
-          });
-        } else {
-          console.log('[TTS] No SSML found, using fallback playAudio');
-          playAudio(lastMessage.id, lastMessage.content).catch((err) => {
-            console.log('[TTS] Auto-play blocked, user can click speaker manually', err);
-          });
-        }
-      }
-    } else if (messages.length > 0 && chat && !isAvatarVisible) {
-      console.log('[TTS] ⏳ Avatar minimized - TTS will play when avatar opens...');
-    } else if (messages.length > 0 && chat && !avatarIsReady) {
-      console.log('[TTS] ⏳ Waiting for avatar Unity instance to load...');
+
+    if (messages.length === 0 || !chat) {
+      return; // No messages or chat yet
+    }
+
+    const lastMessage = messages[messages.length - 1];
+
+    // Debug logging
+    console.log('[TTS AUTO-PLAY] Checking conditions:', {
+      messageCount: messages.length,
+      lastMessageRole: lastMessage.role,
+      lastMessageId: lastMessage.id,
+      alreadyPlayed: lastPlayedRef.current,
+      avatarReady: avatarIsReady,
+      avatarVisible: isAvatarVisible,
+      streaming: isStreaming
+    });
+
+    // Skip if not an assistant message or already played
+    if (lastMessage.role !== 'assistant' || lastMessage.id === lastPlayedRef.current) {
+      return;
+    }
+
+    // Skip if streaming in progress
+    if (isStreaming) {
+      console.log('[TTS AUTO-PLAY] ⏳ Streaming in progress, waiting...');
+      return;
+    }
+
+    // Check avatar state
+    if (!avatarIsReady) {
+      console.log('[TTS AUTO-PLAY] ⏳ Avatar not ready yet, will auto-play when ready...');
+      return;
+    }
+
+    if (!isAvatarVisible) {
+      console.log('[TTS AUTO-PLAY] ⏳ Avatar minimized, will auto-play when opened...');
+      return;
+    }
+
+    // All conditions met - auto-play!
+    console.log('[TTS AUTO-PLAY] ✅ All conditions met - Auto-playing:', lastMessage.id);
+    console.log('[TTS AUTO-PLAY] Chat mode:', chat.mode, '- Will use', chat.mode === 'tutor' ? 'PHONEME' : 'REGULAR', 'TTS');
+    lastPlayedRef.current = lastMessage.id;
+
+    // 🎯 Use SSML-based TTS if available (for tutor mode with phonemes)
+    const ssml = (lastMessage.metadata as any)?.speakSSML;
+    if (ssml) {
+      const persona = (lastMessage.metadata as any)?.speakMeta?.persona || tutorSession?.session?.personaId || 'Priya';
+      const language = (lastMessage.metadata as any)?.speakMeta?.language || chat?.language || 'en';
+      console.log('[TTS AUTO-PLAY] Using SSML with phonemes - persona:', persona, 'lang:', language);
+      playSSMLAudio(lastMessage.id, ssml, persona, language).catch((err) => {
+        console.error('[TTS AUTO-PLAY] ❌ Playback failed:', err);
+        console.log('[TTS AUTO-PLAY] User can click speaker icon manually');
+      });
+    } else {
+      console.log('[TTS AUTO-PLAY] No SSML metadata, using fallback text TTS');
+      playAudio(lastMessage.id, lastMessage.content).catch((err) => {
+        console.error('[TTS AUTO-PLAY] ❌ Playback failed:', err);
+        console.log('[TTS AUTO-PLAY] User can click speaker icon manually');
+      });
     }
   }, [messages, isStreaming, chat, avatarIsReady, avatarViewState]); // 🆕 Added avatarViewState dependency
 

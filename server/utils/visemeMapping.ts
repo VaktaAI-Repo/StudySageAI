@@ -40,24 +40,111 @@ const POLLY_TO_UNITY_VISEME_MAP: Record<string, string> = {
 
 /**
  * Convert Polly visemes to Unity phoneme sequence with timing
+ * 🎯 OPTIMIZED: Natural lip-sync with jaw movement and smoothing
  */
 export function mapPollyVisemesToUnityPhonemes(
   visemes: Array<{time: number; type: string; value: string}>
 ): PhonemeData[] {
   const phonemes: PhonemeData[] = [];
-  
-  for (const viseme of visemes) {
+
+  // Visemes that require jaw opening (vowels + some consonants)
+  const JAW_OPEN_VISEMES = ['a', 'E', 'e', 'i', 'o', 'u', '@'];
+
+  // 🎯 SMOOTHING: Minimum phoneme duration to prevent rapid vibration
+  const MIN_PHONEME_DURATION_MS = 150; // 150ms minimum (increased from 80ms for smoother transitions)
+
+  // Weight mapping for natural lip movement (VERY REDUCED to eliminate vibration)
+  const getPhonemeWeight = (visemeCode: string): number => {
+    if (visemeCode === 'sil') return 0;
+
+    // 🎯 VERY LOW WEIGHTS: Subtle, natural lip movement only
+    // Vowels: gentle weight for smooth mouth opening
+    if (['a', 'E', 'e', 'i', 'o', 'u', '@'].includes(visemeCode)) {
+      return 0.35; // DRASTICALLY reduced - subtle vowel movement
+    }
+
+    // Strong consonants: light weight
+    if (['p', 'f', 'T', 't'].includes(visemeCode)) {
+      return 0.30; // Very gentle articulation
+    }
+
+    // Soft consonants: very light weight
+    return 0.25; // Minimal movement
+  };
+
+  // Calculate jaw opening based on viseme type (DISABLED FOR NOW - Unity might not have JawOpen)
+  const getJawOpening = (visemeCode: string): number => {
+    // 🎯 DISABLED: Unity avatar might not have "JawOpen" blendshape
+    // Jaw movement should be handled by vowel blendshapes themselves
+    return 0; // Disabled jaw opening for now
+
+    /* ORIGINAL CODE - Enable if Unity has JawOpen blendshape:
+    if (!JAW_OPEN_VISEMES.includes(visemeCode)) return 0;
+
+    // Wide open vowels (ah, ae)
+    if (['a', 'E'].includes(visemeCode)) return 0.30;
+    // Medium open vowels (oh, oo, ee)
+    if (['o', 'u', 'e'].includes(visemeCode)) return 0.20;
+    // Slight open (ih, er, consonants)
+    return 0.10;
+    */
+  };
+
+  // 🎯 TIMING SMOOTHING: Filter out phonemes that are too close together
+  let lastPhonemeTime = -MIN_PHONEME_DURATION_MS;
+  let lastBlendshape = 'sil';
+  let lastWeight = 0;
+
+  for (let i = 0; i < visemes.length; i++) {
+    const viseme = visemes[i];
+    const currentTime = viseme.time;
+
+    // Skip phonemes that are too close to previous one (anti-vibration)
+    if (currentTime - lastPhonemeTime < MIN_PHONEME_DURATION_MS && i > 0) {
+      console.log(`[VISEME MAPPING] ⏭️ Skipping rapid phoneme at ${currentTime}ms (< ${MIN_PHONEME_DURATION_MS}ms gap)`);
+      continue;
+    }
+
     const unityBlendshape = POLLY_TO_UNITY_VISEME_MAP[viseme.value] || 'sil';
-    
+    const weight = getPhonemeWeight(viseme.value);
+    const jawOpen = getJawOpening(viseme.value);
+
+    // 🎯 SMOOTH TRANSITIONS: Add interpolation between different phonemes
+    if (i > 0 && lastBlendshape !== 'sil' && unityBlendshape !== lastBlendshape) {
+      // Add a transitional "ease-out" of previous phoneme (30ms before current)
+      const transitionTime = currentTime - 30;
+      if (transitionTime > lastPhonemeTime) {
+        phonemes.push({
+          time: transitionTime,
+          blendshape: lastBlendshape,
+          weight: lastWeight * 0.3, // Fade to 30% of previous weight
+        });
+      }
+    }
+
+    // Add main phoneme with reduced weight
     phonemes.push({
-      time: viseme.time,
+      time: currentTime,
       blendshape: unityBlendshape,
-      weight: unityBlendshape === 'sil' ? 0 : 1.0, // Full weight for active phonemes
+      weight: weight,
     });
+
+    // Add jaw movement for vowels (separate blendshape) - currently disabled
+    if (jawOpen > 0) {
+      phonemes.push({
+        time: currentTime,
+        blendshape: 'JawOpen', // Unity jaw blendshape
+        weight: jawOpen,
+      });
+    }
+
+    lastPhonemeTime = currentTime;
+    lastBlendshape = unityBlendshape;
+    lastWeight = weight;
   }
-  
-  console.log(`[VISEME MAPPING] Mapped ${visemes.length} Polly visemes → ${phonemes.length} Unity phonemes`);
-  
+
+  console.log(`[VISEME MAPPING] ✅ Smoothed ${visemes.length} Polly visemes → ${phonemes.length} Unity phonemes (${MIN_PHONEME_DURATION_MS}ms min gap)`);
+
   return phonemes;
 }
 

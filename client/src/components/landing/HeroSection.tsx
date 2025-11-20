@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Sparkles } from "lucide-react";
-import avatarPath from "@assets/ChatGPT Image Oct 7, 2025, 10_31_06 AM_1759813335869.png";
+// import avatarPath from "@assets/ChatGPT Image Oct 7, 2025, 10_31_06 AM_1759813335869.png"; // Temporarily disabled - avatar image missing
+const avatarPath = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='45' fill='%234f46e5'/%3E%3Ccircle cx='50' cy='40' r='15' fill='white'/%3E%3Ccircle cx='50' cy='75' r='25' fill='white'/%3E%3C/svg%3E"; // Placeholder avatar
 
 interface HeroSectionProps {
   onStartLearning: () => void;

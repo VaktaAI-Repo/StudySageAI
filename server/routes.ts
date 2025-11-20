@@ -2,6 +2,8 @@ import type { Express } from "express";
 import { createServer, type Server } from "http";
 import { WebSocketServer } from 'ws';
 import { storage } from "./storage";
+import { db } from "./db";
+import { sql } from "drizzle-orm";
 import { setupAuth, isAuthenticated, getSessionStore } from "./auth";
 import { ObjectStorageService, ObjectNotFoundError } from "./objectStorage";
 import { ObjectPermission } from "./objectAcl";
@@ -16,6 +18,9 @@ import testValidationRouter from "./routes/testValidation";
 import unityAssetsRouter from "./routes/unityAssets";
 import adminRouter from "./routes/admin";
 import uploadRouter from "./routes/upload";
+import enhancedDocChatRouter from "./routes/enhanced-docchat-routes";
+import analyticsRouter from "./routes/analytics";
+import debugRouter from "./routes/debug-routes";
 import { uploadLimiter, aiLimiter } from "./middleware/security";
 import type { VoiceWebSocketClient, VoiceMessage, AudioChunkMessage, AvatarStateMessage, TextQueryMessage } from "./types/voiceWebSocket";
 import { parse as parseUrl } from 'url';
@@ -385,6 +390,86 @@ export async function registerRoutes(app: Express): Promise<Server> {
 
   // Upload routes (resumable uploads, deduplication, virus scanning)
   app.use('/api', uploadRouter);
+
+  // Enhanced DocChat routes (intelligent query processing, intent classification)
+  app.use('/api', isAuthenticated, aiLimiter, enhancedDocChatRouter);
+
+  // Analytics routes (system metrics, usage stats, performance monitoring)
+  app.use('/api/analytics', isAuthenticated, analyticsRouter);
+
+  // Debug routes (diagnostic endpoints for troubleshooting)
+  app.use('/api/debug', isAuthenticated, debugRouter);
+
+  // RAG Diagnostic endpoint
+  app.get('/api/debug/rag-diagnosis', isAuthenticated, async (req: any, res) => {
+    try {
+      const { docId, chatId } = req.query;
+
+      if (!docId) {
+        return res.status(400).json({ error: 'docId query parameter required' });
+      }
+
+      const results: any = {};
+
+      // 1. Check if chunks exist
+      const chunksQuery = await db.execute(sql`
+        SELECT id, doc_id, ord,
+               LEFT(text, 100) as text_preview,
+               tokens
+        FROM chunks
+        WHERE doc_id = ${docId}
+        LIMIT 5
+      `);
+      results.chunks = {
+        count: chunksQuery.rows.length,
+        data: chunksQuery.rows
+      };
+
+      // 2. Check embedding status
+      const embeddingQuery = await db.execute(sql`
+        SELECT id, ord,
+               CASE WHEN embedding IS NULL THEN 'NULL' ELSE 'EXISTS' END as embedding_status,
+               array_length(embedding, 1) as embedding_dimension
+        FROM chunks
+        WHERE doc_id = ${docId}
+        LIMIT 5
+      `);
+      results.embeddings = embeddingQuery.rows;
+
+      // 3. Check chat-document relationship (if chatId provided)
+      if (chatId) {
+        const chatQuery = await db.execute(sql`
+          SELECT id, doc_ids, mode, created_at
+          FROM chats
+          WHERE id = ${chatId}
+        `);
+        results.chat = chatQuery.rows[0];
+      }
+
+      // 4. Check document exists
+      const docQuery = await db.execute(sql`
+        SELECT id, title, source_type, status,
+               (metadata->>'chunkCount')::int as chunk_count,
+               (metadata->>'videoId') as video_id
+        FROM documents
+        WHERE id = ${docId}
+      `);
+      results.document = docQuery.rows[0];
+
+      // 5. Total chunks in database
+      const totalQuery = await db.execute(sql`
+        SELECT COUNT(*) as total_chunks,
+               COUNT(DISTINCT doc_id) as total_docs
+        FROM chunks
+      `);
+      results.totalStats = totalQuery.rows[0];
+
+      res.json(results);
+    } catch (error) {
+      console.error('RAG diagnosis error:', error);
+      res.status(500).json({ error: 'Failed to run diagnosis', details: String(error) });
+    }
+  });
 
   // Tutor routes
   app.post('/api/tutor/session', isAuthenticated, async (req: any, res) => {

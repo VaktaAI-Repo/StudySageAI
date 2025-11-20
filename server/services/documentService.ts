@@ -123,58 +123,93 @@ export class DocumentService {
   private async extractFromYouTube(url: string): Promise<{ text: string; metadata: any }> {
     try {
       console.log('[YouTube] Processing URL:', url);
-      
+
       // Extract video ID from various YouTube URL formats
       const videoId = this.extractYouTubeVideoId(url);
       if (!videoId) {
         throw new Error('Invalid YouTube URL. Please provide a valid YouTube video link.');
       }
-      
+
       console.log('[YouTube] Extracted video ID:', videoId);
-      
+
+      // Fetch video title from YouTube page
+      let videoTitle = 'YouTube Video';
+      try {
+        const youtubeUrl = `https://www.youtube.com/watch?v=${videoId}`;
+        const response = await fetch(youtubeUrl);
+        const html = await response.text();
+
+        // Extract title from YouTube page HTML
+        const titleMatch = html.match(/<title[^>]*>(.*?)<\/title>/i);
+        if (titleMatch && titleMatch[1]) {
+          // YouTube titles usually end with " - YouTube", remove it
+          videoTitle = titleMatch[1].replace(/ - YouTube$/i, '').trim();
+          console.log('[YouTube] Extracted video title:', videoTitle);
+        }
+      } catch (titleError) {
+        console.warn('[YouTube] Could not extract video title, using default:', titleError);
+      }
+
       // Fetch transcript using video ID
       const transcript = await YoutubeTranscript.fetchTranscript(videoId);
-      
+
       if (!transcript || transcript.length === 0) {
         console.error('[YouTube] No transcript found for URL:', url);
         throw new Error('This video does not have captions/transcript available. Please try another video with captions enabled.');
       }
-      
+
       console.log(`[YouTube] Successfully fetched transcript: ${transcript.length} segments`);
-      
+
+      // Debug: Log first few transcript entries to check offset/duration
+      console.log('[YouTube] First 3 transcript entries:', transcript.slice(0, 3).map(e => ({
+        text: e.text?.substring(0, 50),
+        offset: e.offset,
+        duration: e.duration
+      })));
+
       // Extract text from segments
       const text = transcript.map(entry => entry.text).join(' ');
-      // Library returns offset and duration in milliseconds
-      const durationMs = transcript.length > 0 ? 
+      // Library returns offset and duration in seconds
+      const duration = transcript.length > 0 ?
         transcript[transcript.length - 1].offset + transcript[transcript.length - 1].duration : 0;
-      const duration = durationMs / 1000;
-      
+
       console.log('[YouTube] Transcript text:', text.length, 'characters');
       console.log('[YouTube] First 200 chars:', text.substring(0, 200));
-      
+
       if (text.trim().length === 0) {
         console.error('[YouTube] Transcript text is empty');
         throw new Error('Video transcript is empty. Please try another video with captions enabled.');
       }
-      
+
+      const transcriptSegments = transcript.map(entry => ({
+        text: entry.text,
+        startTime: Math.floor(entry.offset), // offset is already in seconds
+        duration: Math.floor(entry.duration) // duration is already in seconds
+      }));
+
+      console.log('[YouTube] Created transcript segments. First 3:',
+        transcriptSegments.slice(0, 3).map(s => ({
+          text: s.text.substring(0, 20),
+          startTime: s.startTime,
+          duration: s.duration
+        }))
+      );
+
       return {
         text,
         metadata: {
+          title: videoTitle,
           videoId,
           url,
           duration: `${Math.floor(duration / 60)}:${Math.floor(duration % 60).toString().padStart(2, '0')}`,
           segments: transcript.length,
-          transcriptSegments: transcript.map(entry => ({
-            text: entry.text,
-            startTime: Math.floor(entry.offset / 1000), // Convert ms to seconds
-            duration: Math.floor(entry.duration / 1000)
-          })),
+          transcriptSegments,
           extractedAt: new Date().toISOString()
         }
       };
     } catch (error) {
       console.error('[YouTube] Extraction error:', error);
-      
+
       // Provide user-friendly error messages
       const errorMsg = error instanceof Error ? error.message : String(error);
       if (errorMsg.includes('not available') || errorMsg.includes('disabled')) {
@@ -473,10 +508,16 @@ export class DocumentService {
     fileKey?: string
   ): Promise<string> {
     try {
-      // Create document record
+      // Extract text first to get the actual title from metadata if available
+      const { text, metadata } = await this.extractText(sourceType, content, sourceUrl);
+
+      // Use extracted title from metadata if available (for YouTube and web)
+      const finalTitle = metadata?.title || title;
+
+      // Create document record with the final title
       const docData: InsertDocument = {
         userId,
-        title,
+        title: finalTitle,
         sourceType,
         sourceUrl,
         fileKey,
@@ -485,14 +526,11 @@ export class DocumentService {
 
       const document = await storage.createDocument(docData);
 
-      // Extract text
-      const { text, metadata } = await this.extractText(sourceType, content, sourceUrl);
-      
       // Analyze document
-      const analysis = await aiService.analyzeDocument(title, text, sourceType);
+      const analysis = await aiService.analyzeDocument(finalTitle, text, sourceType);
 
       // Chunk text with document title for citations using semantic chunking
-      const chunks = await this.chunkText(text, document.id, title, analysis.language || 'en');
+      const chunks = await this.chunkText(text, document.id, finalTitle, analysis.language || 'en');
       
       // Check if chunks were created
       if (chunks.length === 0) {
@@ -532,12 +570,20 @@ export class DocumentService {
       await storage.createChunks(chunksWithEmbeddings);
 
       // Update document with metadata
-      await storage.updateDocumentStatus(document.id, 'ready', {
+      const finalMetadata = {
         ...metadata,
         ...analysis,
         totalTokens: this.countTokens(text),
         chunkCount: chunks.length
-      });
+      };
+
+      console.log('[METADATA] About to save document metadata. Has transcriptSegments?',
+        !!finalMetadata.transcriptSegments,
+        'First segment:',
+        finalMetadata.transcriptSegments?.[0]
+      );
+
+      await storage.updateDocumentStatus(document.id, 'ready', finalMetadata);
 
       console.log(`Processed document ${document.id}: ${chunks.length} chunks stored`);
 
@@ -565,22 +611,43 @@ export class DocumentService {
     limit: number = 8
   ): Promise<{ text: string; metadata: any; score: number }[]> {
     try {
+      console.log('[RAG Retrieval] ========== START ==========');
+      console.log('[RAG Retrieval] Query:', query);
+      console.log('[RAG Retrieval] User ID:', userId);
+      console.log('[RAG Retrieval] Document IDs:', docIds);
+      console.log('[RAG Retrieval] Limit:', limit);
+
       // Validate query
       if (!query || query.trim().length === 0) {
-        console.warn('[DocumentService] Empty query provided to retrieveRelevantChunks, returning empty results');
+        console.warn('[RAG Retrieval] Empty query provided, returning empty results');
         return [];
       }
-      
+
       // Generate embedding for the query
+      console.log('[RAG Retrieval] Generating query embedding...');
       const queryEmbedding = await aiService.generateEmbedding(query);
-      
+      console.log('[RAG Retrieval] Query embedding generated. Length:', queryEmbedding.length);
+      console.log('[RAG Retrieval] Embedding preview:', queryEmbedding.slice(0, 5));
+
       // Use pgvector similarity search
+      console.log('[RAG Retrieval] Executing vector search in database...');
       const results = await storage.searchChunksByEmbedding(
         queryEmbedding,
         docIds,
         limit
       );
-      
+
+      console.log('[RAG Retrieval] ========== RESULTS ==========');
+      console.log('[RAG Retrieval] Chunks found:', results.length);
+      if (results.length > 0) {
+        console.log('[RAG Retrieval] Top result similarity:', results[0].similarity);
+        console.log('[RAG Retrieval] Top result docId:', results[0].docId);
+        console.log('[RAG Retrieval] Top result text preview:', results[0].text.substring(0, 100));
+      } else {
+        console.warn('[RAG Retrieval] ⚠️  NO CHUNKS FOUND - This is the problem!');
+      }
+      console.log('[RAG Retrieval] ========== END ==========');
+
       // Format results with metadata
       return results.map(chunk => ({
         text: chunk.text,
@@ -596,7 +663,7 @@ export class DocumentService {
         score: chunk.similarity
       }));
     } catch (error) {
-      console.error('Error retrieving relevant chunks:', error);
+      console.error('[RAG Retrieval] ❌ ERROR:', error);
       return [];
     }
   }

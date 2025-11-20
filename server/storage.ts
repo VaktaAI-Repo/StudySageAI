@@ -434,20 +434,26 @@ export class DatabaseStorage implements IStorage {
     docIds?: string[],
     limit: number = 8
   ): Promise<Array<Chunk & { similarity: number }>> {
+    console.log('[DB Search] ========== DATABASE VECTOR SEARCH ==========');
+    console.log('[DB Search] Query embedding length:', queryEmbedding.length);
+    console.log('[DB Search] Document IDs filter:', docIds);
+    console.log('[DB Search] Limit:', limit);
+
     const embeddingStr = JSON.stringify(queryEmbedding);
-    
+
     // Build query with probes setting in same SQL statement (ensures same connection)
     // Using CTE to set probes, then execute search in same query
     // <#> is negative inner product operator, so we multiply by -1 to get actual score
     let query;
     if (docIds && docIds.length > 0) {
+      console.log('[DB Search] Using document ID filter. Doc IDs:', docIds);
       // Filter by specific documents using parameterized array (SQL injection safe)
       // sql.join creates comma-separated list for = ANY() operator
       const docIdsLiterals = docIds.map(id => sql`${id}`);
       query = sql`
         WITH _ AS (SELECT set_config('ivfflat.probes', '10', true))
-        SELECT 
-          id, doc_id as "docId", ord, text, tokens, page, section, heading, 
+        SELECT
+          id, doc_id as "docId", ord, text, tokens, page, section, heading,
           lang as language, hash, embedding, metadata, created_at as "createdAt",
           ((embedding <#> ${embeddingStr}::vector) * -1) as similarity
         FROM chunks
@@ -456,11 +462,12 @@ export class DatabaseStorage implements IStorage {
         LIMIT ${limit}
       `;
     } else {
+      console.log('[DB Search] No document ID filter - searching all chunks');
       // No filter - search all chunks
       query = sql`
         WITH _ AS (SELECT set_config('ivfflat.probes', '10', true))
-        SELECT 
-          id, doc_id as "docId", ord, text, tokens, page, section, heading, 
+        SELECT
+          id, doc_id as "docId", ord, text, tokens, page, section, heading,
           lang as language, hash, embedding, metadata, created_at as "createdAt",
           ((embedding <#> ${embeddingStr}::vector) * -1) as similarity
         FROM chunks
@@ -468,8 +475,27 @@ export class DatabaseStorage implements IStorage {
         LIMIT ${limit}
       `;
     }
-    
+
+    console.log('[DB Search] Executing vector similarity search...');
     const results = await db.execute(query);
+    console.log('[DB Search] Database returned', results.rows.length, 'chunks');
+
+    if (results.rows.length > 0) {
+      const topResult = results.rows[0] as any;
+      console.log('[DB Search] Top result:', {
+        docId: topResult.docId,
+        similarity: topResult.similarity,
+        textPreview: topResult.text?.substring(0, 80)
+      });
+    } else {
+      console.warn('[DB Search] ⚠️  NO RESULTS FROM DATABASE!');
+      console.log('[DB Search] Debugging info:');
+      console.log('[DB Search] - Check if chunks exist for docIds:', docIds);
+      console.log('[DB Search] - Check if embeddings are NULL in database');
+      console.log('[DB Search] - Check embedding dimensions match (should be 384 for all-MiniLM-L6-v2)');
+    }
+    console.log('[DB Search] ========== END DATABASE SEARCH ==========');
+
     return results.rows as unknown as Array<Chunk & { similarity: number }>;
   }
 

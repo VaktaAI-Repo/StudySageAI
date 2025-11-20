@@ -103,8 +103,9 @@ export class VoiceService {
           VoiceId: voiceId,
           Engine: 'neural', // Neural voices for better quality
           LanguageCode: language === 'hi' ? 'hi-IN' : 'en-IN',
+          SampleRate: '24000', // Higher quality audio
         });
-        
+
         response = await polly.send(command);
       } catch (neuralError: any) {
         // Fallback to standard engine if neural not supported
@@ -116,8 +117,9 @@ export class VoiceService {
             VoiceId: voiceId,
             Engine: 'standard', // Fallback to standard
             LanguageCode: language === 'hi' ? 'hi-IN' : 'en-IN',
+            SampleRate: '24000', // Higher quality audio
           });
-          
+
           response = await polly.send(fallbackCommand);
         } else {
           throw neuralError;
@@ -213,13 +215,14 @@ export class VoiceService {
       
       console.log(`[VOICE+VISEMES] Synthesizing audio + visemes with Polly ${voiceId}...`);
       
-      // 1. Get audio (MP3)
+      // 1. Get audio (MP3) - Optimized for natural speech
       const audioCommand = new SynthesizeSpeechCommand({
         Text: text,
         OutputFormat: 'mp3',
         VoiceId: voiceId,
-        Engine: 'standard', // Must match viseme engine
+        Engine: 'standard', // Must match viseme engine (neural doesn't support visemes)
         LanguageCode: language === 'hi' ? 'hi-IN' : 'en-IN',
+        SampleRate: '24000', // Higher quality audio (default is 22050)
       });
       
       const audioResponse = await polly.send(audioCommand);
@@ -287,7 +290,7 @@ export class VoiceService {
       
       console.log(`[VOICE+SSML] Synthesizing SSML audio + visemes with Polly ${voiceId} (${engine})...`);
       
-      // 1. Get audio (MP3) from SSML
+      // 1. Get audio (MP3) from SSML - Optimized for natural speech
       const audioCommand = new SynthesizeSpeechCommand({
         Text: ssml,
         TextType: 'ssml', // 🎯 KEY: Tell Polly this is SSML
@@ -295,6 +298,7 @@ export class VoiceService {
         VoiceId: voiceId as any,
         Engine: engine,
         LanguageCode: languageCode,
+        SampleRate: '24000', // Higher quality audio (default is 22050)
       });
       
       const audioResponse = await polly.send(audioCommand);

@@ -208,12 +208,19 @@ export class AgenticRAGService {
   }
 
   private async planApproach(query: string, language: string): Promise<string> {
+    let langInstruction = '';
+    if (language === 'hi') {
+      langInstruction = ' Respond in Hindi.';
+    } else if (language === 'hinglish') {
+      langInstruction = ' Respond in natural Hinglish (mix Hindi and English naturally).';
+    }
+
     const response = await getOpenAI().chat.completions.create({
       model: 'gpt-4',
       messages: [
         {
           role: 'system',
-          content: `You are a planning agent. Analyze the user query and create a brief plan (2-3 steps) for how to answer it using document search. Be concise.${language === 'hi' ? ' Respond in Hindi.' : ''}`
+          content: `You are a planning agent. Analyze the user query and create a brief plan (2-3 steps) for how to answer it using document search. Be concise.${langInstruction}`
         },
         {
           role: 'user',
@@ -247,7 +254,7 @@ Respond in JSON format:
   "input": { ...tool parameters }
 }
 
-If you have enough information, use "synthesize_answer" as the tool.${language === 'hi' ? ' Descriptions can be in Hindi.' : ''}`;
+If you have enough information, use "synthesize_answer" as the tool.${language === 'hi' ? ' Descriptions can be in Hindi.' : language === 'hinglish' ? ' Descriptions can be in natural Hinglish.' : ''}`;
 
     const userMessageTemplate = `Original Query: "${originalQuery}"
 
@@ -401,9 +408,57 @@ Is this helpful? Do we need more information?`
     language: string,
     onChunk?: (chunk: string) => void
   ): Promise<string> {
-    const langInstruction = language === 'hi' 
-      ? 'Respond in Hindi (हिन्दी). Use Devanagari script.'
-      : 'Respond in English.';
+    let langInstruction = '';
+
+    if (language === 'hi') {
+      langInstruction = 'Respond in Hindi (हिन्दी). Use Devanagari script.';
+    } else if (language === 'hinglish') {
+      langInstruction = `Respond in NATURAL CONVERSATIONAL HINGLISH - exactly like an Indian teacher explains to students.
+
+🎯 PERFECT HINGLISH STYLE:
+✅ "Electric charge ek fundamental property hai matter ki jo electromagnetic forces create karta hai"
+✅ "Basically, har particle ke paas ek charge hota hai - ya toh positive ya negative"
+✅ "Same charges repel karte hain aur opposite charges attract karte hain"
+✅ "Jab tum plastic comb se apne baalon ko karte ho, toh electrons transfer ho jate hain"
+
+❌ NEVER DO THIS:
+❌ "Electric Charge, or 'Vidhut Avesh' in Hindi, is a fundamental property..."
+❌ "The force (known as Bal in Hindi) acts..."
+❌ Pure English sentences
+
+🔑 MANDATORY RULES:
+
+1. **HINDI VERBS & GRAMMAR** (Most Important!):
+   - ALWAYS use: hai, hota hai, hoti hai, hote hain, karta hai, karte hain, kehlaata hai, lagta hai, aate hain
+   - Example: "Electrons negative charge carry karte hain"
+   - Example: "Yeh static electricity kehlaata hai"
+
+2. **HINDI CONNECTORS**:
+   - Use: aur, ya, toh, kyunki, isi wajah se, jab, agar, ke paas, ke beech, me
+   - Example: "Jab electrons move karte hain toh current flow hota hai"
+
+3. **CONVERSATIONAL MARKERS**:
+   - Start with: "Dekho,", "Basically,", "Toh,"
+   - Use throughout: matlab, yaani, isi liye
+   - End with: "Samajh me aaya?", "Kuch aur detail me jaanna hai?"
+
+4. **TECHNICAL TERMS IN ENGLISH**:
+   - Keep ALL scientific terms in English: charge, electron, proton, force, electromagnetic, etc.
+   - NEVER translate to Sanskrit/formal Hindi (NO Vidhut Avesh, NO Urja, NO Bal)
+
+5. **REAL-LIFE EXAMPLES**:
+   - Give examples with natural Hinglish explanation
+   - Example: "Real example: Jab tum plastic comb se apne baalon ko karte ho, toh electrons transfer ho jate hain"
+
+6. **STRUCTURE**:
+   - Use bullet points naturally: "Do types ke charges hote hain: 1. Positive charge... 2. Negative charge..."
+   - Add formulas/key points in English but explanation in Hinglish
+   - End with friendly question to check understanding
+
+REMEMBER: Write like you're explaining to your friend in person - natural Hindi+English mix!`;
+    } else {
+      langInstruction = 'Respond in English.';
+    }
 
     const systemPrompt = `You are a helpful AI tutor for Indian students. Synthesize a comprehensive answer based on the gathered information. Include citations with [source number] format. ${langInstruction}`;
 

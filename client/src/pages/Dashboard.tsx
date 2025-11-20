@@ -1,27 +1,11 @@
+import { useState, useEffect } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { useAuth } from "@/hooks/useAuth";
-import { Button } from "@/components/ui/button";
-import { Card, CardContent } from "@/components/ui/card";
+import { motion } from "framer-motion";
 import { Link } from "wouter";
 import {
-  BookOpen,
-  CheckCircle,
-  Clock,
-  Target,
-  MessageCircle,
-  Upload,
-  ClipboardList,
-  NotebookPen,
-  Calendar,
-  User,
-  GraduationCap,
-  FileText,
-  HelpCircle,
-  Folder,
-  TrendingUp,
-  Plus,
-  Brain,
-  Sparkles,
+  BookOpen, Brain, FileText, Target, Calendar, Clock,
+  Zap, Award, ChevronRight, Flame, Search
 } from "lucide-react";
 
 interface DashboardStats {
@@ -37,350 +21,430 @@ interface ActivityItem {
   icon: string;
   title: string;
   time: string;
+  subject?: string;
 }
 
 interface TaskItem {
   id: string;
-  icon: string;
-  status: string;
-  title: string;
-  duration: string;
-  subject: string;
+  icon?: string;
+  status?: string;
+  title?: string;
+  duration?: string;
+  subject?: string;
+  // Additional properties for flexibility
+  color?: string;
+  task?: string;
+  time?: string;
 }
-
-// Icon mapping helper
-const getIconComponent = (iconName: string) => {
-  const iconMap: Record<string, any> = {
-    MessageCircle,
-    CheckCircle,
-    Calendar,
-    BookOpen,
-    ClipboardList,
-    Brain,
-    FileText,
-  };
-  return iconMap[iconName] || MessageCircle;
-};
 
 export default function Dashboard() {
   const { user } = useAuth();
+  const [greeting, setGreeting] = useState('');
 
-  // Fetch real dashboard data from APIs
-  const { data: stats, isLoading: statsLoading } = useQuery<DashboardStats>({
+  // Fetch real dashboard data
+  const { data: stats } = useQuery<DashboardStats>({
     queryKey: ["/api/stats"],
   });
 
-  const { data: recentActivity, isLoading: activityLoading } = useQuery<ActivityItem[]>({
+  const { data: recentActivity } = useQuery<ActivityItem[]>({
     queryKey: ["/api/activity"],
   });
 
-  const { data: upcomingTasks, isLoading: tasksLoading } = useQuery<TaskItem[]>({
+  const { data: upcomingTasks } = useQuery<TaskItem[]>({
     queryKey: ["/api/tasks/upcoming"],
   });
 
+  useEffect(() => {
+    const hour = new Date().getHours();
+    if (hour < 12) setGreeting('Good Morning');
+    else if (hour < 17) setGreeting('Good Afternoon');
+    else setGreeting('Good Evening');
+  }, []);
+
   const firstName = user?.firstName || "Student";
 
+  // Mock data for gamification (replace with real API data later)
+  const streak = 7;
+  const xp = 2450;
+  const level = 12;
+  const nextLevelXP = 3000;
+  const xpProgress = (xp / nextLevelXP) * 100;
+
   return (
-    <div className="p-8 space-y-6 max-w-7xl mx-auto" data-testid="dashboard-container">
-      {/* Welcome Section with Gradient Text */}
-      <div className="relative overflow-hidden rounded-2xl bg-gradient-subtle dark:bg-gradient-to-br dark:from-primary/20 dark:to-accent/20 p-10 border border-border/50 shadow-lg" data-testid="welcome-section">
-        <div className="absolute top-0 right-0 w-96 h-96 bg-gradient-radial opacity-30 pointer-events-none" />
-        <div className="relative z-10">
-          <h1 className="text-5xl font-bold mb-3 gradient-text" data-testid="text-welcome-message">
-            Welcome back, {firstName}! 👋
-          </h1>
-          <p className="text-lg text-muted-foreground mb-8">
-            Ready to continue your learning journey?
-          </p>
-          <Button
-            asChild
-            size="lg"
-            className="btn-gradient shadow-lg hover:shadow-xl transition-all duration-200"
-            data-testid="button-start-learning"
-          >
-            <Link href="/tutor">
-              <GraduationCap className="w-5 h-5 mr-2" />
-              Start Learning
-            </Link>
-          </Button>
+    <div className="min-h-screen bg-gradient-to-br from-orange-50 via-white to-purple-50">
+
+      {/* Top Navigation - Modern Search Bar */}
+      <nav className="sticky top-0 z-40 bg-white/80 backdrop-blur-xl border-b border-gray-200/50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+          {/* Logo */}
+          <div className="flex items-center gap-3">
+            <div className="w-8 h-8 rounded-xl bg-gradient-to-br from-primary-500 to-secondary-600 flex items-center justify-center">
+              <Brain className="w-5 h-5 text-white" />
+            </div>
+            <span className="font-display text-xl font-bold hidden sm:block">VaktaAI</span>
+          </div>
+
+          {/* Search Bar */}
+          <div className="hidden md:flex flex-1 max-w-md mx-8">
+            <div className="relative w-full">
+              <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400" />
+              <input
+                type="text"
+                placeholder="Search or press ⌘K..."
+                className="w-full pl-10 pr-4 py-2 rounded-xl border border-gray-200 focus:border-primary-500 focus:ring-2 focus:ring-primary-100 transition text-sm"
+              />
+            </div>
+          </div>
+
+          {/* Right Actions */}
+          <div className="flex items-center gap-3">
+            <button className="relative p-2 hover:bg-gray-100 rounded-xl transition">
+              <span className="text-xl">🔔</span>
+              <span className="absolute top-1 right-1 w-2 h-2 bg-red-500 rounded-full" />
+            </button>
+
+            <button className="flex items-center gap-2 p-2 hover:bg-gray-100 rounded-xl transition">
+              <div className="w-8 h-8 rounded-full bg-gradient-to-br from-primary-500 to-secondary-600 flex items-center justify-center text-white font-semibold text-sm">
+                {firstName.charAt(0).toUpperCase()}
+              </div>
+              <ChevronRight className="w-4 h-4 text-gray-400 hidden sm:block" />
+            </button>
+          </div>
         </div>
-      </div>
+      </nav>
 
-      {/* Stats Grid with Glass Cards */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6" data-testid="stats-grid">
-        {statsLoading ? (
-          <>
-            {[1, 2, 3, 4].map((i) => (
-              <div key={i} className={`glass-card rounded-xl p-6 shadow-md animate-fade-in-up stagger-${i}`} data-testid={`skeleton-stat-${i}`}>
-                <div className="flex flex-col gap-4">
-                  <div className="w-14 h-14 rounded-xl skeleton-shimmer" />
+      {/* Main Content */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-6 sm:py-8">
+
+        {/* Welcome Section */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          className="mb-8"
+        >
+          <h1 className="text-3xl sm:text-4xl font-display font-bold mb-2">
+            {greeting}, {firstName}! 👋
+          </h1>
+          <p className="text-gray-600">
+            Aaj ke liye ready ho? Let's continue your learning journey.
+          </p>
+        </motion.div>
+
+        {/* Gamification Stats Row */}
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 mb-8">
+          {[
+            {
+              icon: Flame,
+              label: 'Study Streak',
+              value: `${streak} days`,
+              change: '+2 from last week',
+              color: 'from-orange-500 to-red-500',
+              emoji: '🔥'
+            },
+            {
+              icon: Zap,
+              label: 'XP Earned',
+              value: xp.toLocaleString(),
+              change: '+320 today',
+              color: 'from-yellow-500 to-orange-500',
+              emoji: '⚡'
+            },
+            {
+              icon: BookOpen,
+              label: 'Chapters Done',
+              value: `${stats?.activeSessions || 12}/25`,
+              change: '48% complete',
+              color: 'from-blue-500 to-purple-500',
+              emoji: '📚'
+            },
+            {
+              icon: Target,
+              label: 'Accuracy',
+              value: `${stats?.quizAccuracy || 87}%`,
+              change: '+5% this week',
+              color: 'from-green-500 to-teal-500',
+              emoji: '🎯'
+            },
+          ].map((stat, index) => (
+            <motion.div
+              key={index}
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: index * 0.1 }}
+              whileHover={{ scale: 1.05 }}
+              className="bg-white rounded-2xl p-4 sm:p-6 border border-gray-200 hover:shadow-lg transition cursor-pointer"
+            >
+              <div className="text-2xl sm:text-3xl mb-2 sm:mb-3">{stat.emoji}</div>
+              <div className="text-xl sm:text-2xl font-bold mb-1">{stat.value}</div>
+              <div className="text-xs sm:text-sm text-gray-600 mb-1 sm:mb-2">{stat.label}</div>
+              <div className="text-xs text-gray-500">{stat.change}</div>
+            </motion.div>
+          ))}
+        </div>
+
+        {/* Two Column Layout */}
+        <div className="grid lg:grid-cols-3 gap-6">
+
+          {/* Left Column - Main Content */}
+          <div className="lg:col-span-2 space-y-6">
+
+            {/* Continue Learning Card */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              whileHover={{ scale: 1.02 }}
+              className="bg-gradient-to-br from-primary-500 to-secondary-600 rounded-3xl p-6 sm:p-8 text-white relative overflow-hidden cursor-pointer"
+            >
+              {/* Background Pattern */}
+              <div className="absolute inset-0 opacity-10">
+                <div className="absolute top-0 right-0 w-64 h-64 bg-white rounded-full -translate-y-1/2 translate-x-1/2" />
+                <div className="absolute bottom-0 left-0 w-48 h-48 bg-white rounded-full translate-y-1/2 -translate-x-1/2" />
+              </div>
+
+              <div className="relative z-10">
+                <div className="flex items-start justify-between mb-6">
                   <div>
-                    <div className="h-10 w-24 skeleton-shimmer rounded-lg mb-2" />
-                    <div className="h-4 w-32 skeleton-shimmer rounded" />
+                    <div className="text-sm font-medium text-white/80 mb-1">Continue Learning</div>
+                    <h3 className="text-xl sm:text-2xl font-bold mb-2">Electric Charges & Fields</h3>
+                    <div className="flex items-center gap-2 text-sm text-white/90">
+                      <Clock className="w-4 h-4" />
+                      <span>12 min left</span>
+                      <span>•</span>
+                      <span>Chapter 1 of 5</span>
+                    </div>
                   </div>
-                </div>
-              </div>
-            ))}
-          </>
-        ) : (
-          <>
-            <div className="glass-card card-hover rounded-xl p-6 shadow-md animate-fade-in-up stagger-1" data-testid="card-active-sessions">
-              <div className="flex flex-col gap-4">
-                <div className="flex items-center justify-between">
-                  <div className="w-14 h-14 rounded-xl bg-gradient-primary flex items-center justify-center shadow-lg">
-                    <BookOpen className="w-7 h-7 text-white" />
-                  </div>
-                </div>
-                <div>
-                  <div className="text-4xl font-bold gradient-text mb-1" data-testid="text-active-sessions-count">
-                    {stats?.activeSessions || 0}
-                  </div>
-                  <p className="text-sm text-muted-foreground font-medium">Active Sessions</p>
-                </div>
-              </div>
-            </div>
 
-            <div className="glass-card card-hover rounded-xl p-6 shadow-md animate-fade-in-up stagger-2" data-testid="card-quiz-accuracy">
-              <div className="flex flex-col gap-4">
-                <div className="flex items-center justify-between">
-                  <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-green-500 to-emerald-600 flex items-center justify-center shadow-lg">
-                    <CheckCircle className="w-7 h-7 text-white" />
-                  </div>
+                  <button className="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-white text-secondary-600 flex items-center justify-center hover:scale-110 transition">
+                    <ChevronRight className="w-5 h-5 sm:w-6 sm:h-6" />
+                  </button>
                 </div>
-                <div>
-                  <div className="text-4xl font-bold gradient-text mb-1" data-testid="text-quiz-accuracy">
-                    {stats?.quizAccuracy || 0}%
+
+                {/* Progress Bar */}
+                <div className="space-y-2">
+                  <div className="flex items-center justify-between text-sm">
+                    <span>Progress</span>
+                    <span className="font-semibold">67%</span>
                   </div>
-                  <p className="text-sm text-muted-foreground font-medium">Quiz Accuracy</p>
+                  <div className="h-2 bg-white/20 rounded-full overflow-hidden">
+                    <motion.div
+                      initial={{ width: 0 }}
+                      animate={{ width: '67%' }}
+                      transition={{ duration: 1, delay: 0.5 }}
+                      className="h-full bg-white rounded-full"
+                    />
+                  </div>
                 </div>
               </div>
-            </div>
+            </motion.div>
 
-            <div className="glass-card card-hover rounded-xl p-6 shadow-md animate-fade-in-up stagger-3" data-testid="card-study-time">
-              <div className="flex flex-col gap-4">
-                <div className="flex items-center justify-between">
-                  <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-amber-500 to-orange-600 flex items-center justify-center shadow-lg">
-                    <Clock className="w-7 h-7 text-white" />
-                  </div>
-                </div>
-                <div>
-                  <div className="text-4xl font-bold gradient-text mb-1" data-testid="text-study-time">
-                    {stats?.studyTime || 0}h
-                  </div>
-                  <p className="text-sm text-muted-foreground font-medium">Study Time</p>
-                </div>
-              </div>
-            </div>
-
-            <div className="glass-card card-hover rounded-xl p-6 shadow-md animate-fade-in-up stagger-4" data-testid="card-goals">
-              <div className="flex flex-col gap-4">
-                <div className="flex items-center justify-between">
-                  <div className="w-14 h-14 rounded-xl bg-gradient-accent flex items-center justify-center shadow-lg">
-                    <Target className="w-7 h-7 text-white" />
-                  </div>
-                </div>
-                <div>
-                  <div className="text-4xl font-bold gradient-text mb-1" data-testid="text-goals-achieved">
-                    {stats?.goalsAchieved || 0}/{stats?.totalGoals || 0}
-                  </div>
-                  <p className="text-sm text-muted-foreground font-medium">Goals Achieved</p>
-                </div>
-              </div>
-            </div>
-          </>
-        )}
-      </div>
-
-      {/* Quick Actions & Recent Activity */}
-      <div className="grid lg:grid-cols-3 gap-6">
-        {/* Recent Activity */}
-        <Card className="lg:col-span-2 shadow-md border-border/50" data-testid="recent-activity-section">
-          <CardContent className="p-6">
-            <div className="flex items-center gap-2 mb-6">
-              <Sparkles className="w-5 h-5 text-primary" />
-              <h2 className="text-2xl font-bold gradient-text">Recent Activity</h2>
-            </div>
-            <div className="space-y-4">
-              {activityLoading ? (
-                <>
-                  {[1, 2, 3].map((i) => (
-                    <div 
-                      key={i} 
-                      className={`rounded-xl p-4 animate-fade-in stagger-${i}`}
-                      data-testid={`skeleton-activity-${i}`}
-                    >
-                      <div className="flex items-start gap-4">
-                        <div className="w-12 h-12 rounded-lg skeleton-shimmer flex-shrink-0" />
-                        <div className="flex-1 space-y-2">
-                          <div className="h-5 w-3/4 skeleton-shimmer rounded" />
-                          <div className="h-4 w-1/2 skeleton-shimmer rounded" />
+            {/* Quick Actions Grid */}
+            <div>
+              <h3 className="text-lg font-semibold mb-4">Quick Actions</h3>
+              <div className="grid grid-cols-2 gap-4">
+                {[
+                  {
+                    icon: Brain,
+                    label: 'AI Tutor',
+                    desc: 'Ask any doubt',
+                    color: 'from-purple-500 to-indigo-600',
+                    href: '/tutor'
+                  },
+                  {
+                    icon: FileText,
+                    label: 'DocChat',
+                    desc: 'Chat with PDFs',
+                    color: 'from-blue-500 to-cyan-600',
+                    href: '/docchat'
+                  },
+                  {
+                    icon: Target,
+                    label: 'Take Quiz',
+                    desc: 'Test yourself',
+                    color: 'from-pink-500 to-rose-600',
+                    href: '/quiz'
+                  },
+                  {
+                    icon: Calendar,
+                    label: 'Study Plan',
+                    desc: 'View schedule',
+                    color: 'from-orange-500 to-amber-600',
+                    href: '/study-plan'
+                  },
+                ].map((action, index) => (
+                  <motion.div
+                    key={index}
+                    initial={{ opacity: 0, scale: 0.9 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    transition={{ delay: 0.1 + index * 0.1 }}
+                    whileHover={{ scale: 1.05 }}
+                  >
+                    <Link href={action.href}>
+                      <button className="group w-full bg-white rounded-2xl p-6 border border-gray-200 hover:shadow-lg transition text-left">
+                        <div className={`w-12 h-12 rounded-xl bg-gradient-to-br ${action.color} flex items-center justify-center mb-4 group-hover:scale-110 transition`}>
+                          <action.icon className="w-6 h-6 text-white" />
                         </div>
+                        <div className="font-semibold mb-1">{action.label}</div>
+                        <div className="text-sm text-gray-500">{action.desc}</div>
+                      </button>
+                    </Link>
+                  </motion.div>
+                ))}
+              </div>
+            </div>
+
+            {/* Recent Activity */}
+            <div>
+              <div className="flex items-center justify-between mb-4">
+                <h3 className="text-lg font-semibold">Recent Activity</h3>
+                <button className="text-sm text-primary-600 hover:text-primary-700 font-medium flex items-center gap-1">
+                  View All
+                  <ChevronRight className="w-4 h-4" />
+                </button>
+              </div>
+
+              <div className="space-y-3">
+                {(recentActivity || [
+                  { id: '1', icon: '✅', title: 'Completed quiz', time: '2 hours ago', subject: 'Physics - Chapter 1' },
+                  { id: '2', icon: '🤖', title: 'Asked AI Tutor', time: '5 hours ago', subject: "Coulomb's Law explanation" },
+                  { id: '3', icon: '📄', title: 'Uploaded document', time: 'Yesterday', subject: 'NCERT Chemistry notes' },
+                ]).slice(0, 3).map((item) => (
+                  <motion.div
+                    key={item.id}
+                    initial={{ opacity: 0, x: -20 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    whileHover={{ x: 5 }}
+                    className="bg-white rounded-xl p-4 border border-gray-200 hover:shadow-md transition cursor-pointer"
+                  >
+                    <div className="flex items-start gap-3">
+                      <div className="text-2xl">{item.icon}</div>
+                      <div className="flex-1 min-w-0">
+                        <div className="font-medium mb-1">{item.title}</div>
+                        <div className="text-sm text-gray-600 truncate">{item.subject || item.title}</div>
                       </div>
+                      <div className="text-xs text-gray-500 whitespace-nowrap">{item.time}</div>
                     </div>
-                  ))}
-                </>
-              ) : recentActivity && recentActivity.length > 0 ? (
-                recentActivity.map((activity: ActivityItem, index: number) => {
-                  const Icon = getIconComponent(activity.icon);
-                  return (
-                    <div 
-                      key={activity.id} 
-                      className={`card-interactive rounded-xl p-4 group cursor-pointer animate-fade-in-up stagger-${Math.min(index + 1, 6)}`}
-                      data-testid={`activity-item-${activity.id}`}
-                    >
-                      <div className="flex items-start gap-4">
-                        <div className="w-12 h-12 rounded-lg bg-gradient-primary flex items-center justify-center flex-shrink-0 shadow-md group-hover:shadow-lg transition-shadow duration-200">
-                          <Icon className="w-6 h-6 text-white" />
-                        </div>
-                        <div className="flex-1">
-                          <p className="font-semibold mb-1 group-hover:text-primary transition-colors duration-200">
-                            {activity.title}
-                          </p>
-                          <p className="text-sm text-muted-foreground flex items-center gap-2">
-                            <Clock className="w-3 h-3" />
-                            {activity.time}
-                          </p>
-                        </div>
-                      </div>
-                    </div>
-                  );
-                })
-              ) : (
-                <div className="text-center py-12 animate-fade-in">
-                  <div className="w-20 h-20 rounded-full bg-gradient-subtle dark:bg-muted/20 flex items-center justify-center mx-auto mb-4">
-                    <TrendingUp className="w-10 h-10 text-muted-foreground/50" />
-                  </div>
-                  <p className="text-base font-medium text-muted-foreground mb-1">No recent activity</p>
-                  <p className="text-sm text-muted-foreground">Start learning to see your progress here</p>
-                </div>
-              )}
-            </div>
-          </CardContent>
-        </Card>
-
-        {/* Quick Actions */}
-        <Card className="shadow-md border-border/50" data-testid="quick-actions-section">
-          <CardContent className="p-6">
-            <div className="flex items-center gap-2 mb-6">
-              <Sparkles className="w-5 h-5 text-primary" />
-              <h2 className="text-2xl font-bold gradient-text">Quick Actions</h2>
-            </div>
-            <div className="space-y-3">
-              <Button 
-                asChild 
-                size="lg"
-                className="w-full justify-start gap-3 btn-gradient text-white shadow-md hover:shadow-lg transition-all duration-200"
-                data-testid="button-start-tutor"
-              >
-                <Link href="/tutor">
-                  <GraduationCap className="w-5 h-5" />
-                  <span className="font-semibold">Start Tutor Session</span>
-                </Link>
-              </Button>
-
-              <Button 
-                asChild 
-                size="lg"
-                className="w-full justify-start gap-3 bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 text-white shadow-md hover:shadow-lg transition-all duration-200"
-                data-testid="button-upload-document"
-              >
-                <Link href="/docchat">
-                  <Upload className="w-5 h-5" />
-                  <span className="font-semibold">Upload Document</span>
-                </Link>
-              </Button>
-
-              <Button 
-                asChild 
-                size="lg"
-                className="w-full justify-start gap-3 bg-gradient-to-r from-amber-500 to-orange-600 hover:from-amber-600 hover:to-orange-700 text-white shadow-md hover:shadow-lg transition-all duration-200"
-                data-testid="button-create-quiz"
-              >
-                <Link href="/quiz">
-                  <ClipboardList className="w-5 h-5" />
-                  <span className="font-semibold">Create Quiz</span>
-                </Link>
-              </Button>
-
-              <Button 
-                asChild 
-                size="lg"
-                className="w-full justify-start gap-3 bg-gradient-to-r from-violet-500 to-purple-600 hover:from-violet-600 hover:to-purple-700 text-white shadow-md hover:shadow-lg transition-all duration-200"
-                data-testid="button-new-note"
-              >
-                <Link href="/notes">
-                  <NotebookPen className="w-5 h-5" />
-                  <span className="font-semibold">New Note</span>
-                </Link>
-              </Button>
-            </div>
-          </CardContent>
-        </Card>
-      </div>
-
-      {/* Upcoming Tasks */}
-      <Card className="shadow-lg border-border/50" data-testid="upcoming-tasks-section">
-        <CardContent className="p-6">
-          <div className="flex items-center justify-between mb-6">
-            <div className="flex items-center gap-2">
-              <Calendar className="w-5 h-5 text-primary" />
-              <h2 className="text-2xl font-bold gradient-text">Upcoming Tasks</h2>
-            </div>
-            <Button asChild variant="ghost" size="sm" className="text-primary hover:text-primary/80" data-testid="button-view-all-tasks">
-              <Link href="/study-plan" className="font-medium">
-                View all →
-              </Link>
-            </Button>
-          </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-            {upcomingTasks && upcomingTasks.length > 0 ? upcomingTasks.map((task: TaskItem) => {
-              const Icon = getIconComponent(task.icon);
-              return (
-                <div 
-                  key={task.id} 
-                  className="card-interactive rounded-xl p-5 group cursor-pointer"
-                  data-testid={`task-item-${task.id}`}
-                >
-                  <div className="flex items-start justify-between mb-3">
-                    <span className={`px-3 py-1.5 text-xs font-semibold rounded-full ${
-                      task.status === 'due-today' ? 'bg-gradient-primary text-white shadow-md' :
-                      task.status === 'tomorrow' ? 'bg-gradient-to-r from-amber-500 to-orange-600 text-white shadow-md' :
-                      'bg-muted text-muted-foreground'
-                    }`}>
-                      {task.status === 'due-today' ? 'Due Today' :
-                       task.status === 'tomorrow' ? 'Tomorrow' :
-                       'Upcoming'}
-                    </span>
-                    <div className="w-8 h-8 rounded-lg bg-gradient-subtle dark:bg-muted/20 flex items-center justify-center">
-                      <Icon className="w-4 h-4 text-primary" />
-                    </div>
-                  </div>
-                  <h3 className="font-semibold mb-2 group-hover:text-primary transition-colors duration-200">
-                    {task.title}
-                  </h3>
-                  <p className="text-sm text-muted-foreground flex items-center gap-1">
-                    <Clock className="w-3 h-3" />
-                    {task.duration} • {task.subject}
-                  </p>
-                </div>
-              );
-            }) : (
-              <div className="col-span-full text-center py-12">
-                <div className="w-20 h-20 rounded-full bg-gradient-subtle dark:bg-muted/20 flex items-center justify-center mx-auto mb-4">
-                  <Calendar className="w-10 h-10 text-muted-foreground/50" />
-                </div>
-                <p className="text-base font-medium text-muted-foreground mb-1">No upcoming tasks</p>
-                <p className="text-sm text-muted-foreground">
-                  <Button asChild variant="link" className="p-0 text-sm h-auto text-primary hover:text-primary/80" data-testid="button-create-study-plan">
-                    <Link href="/study-plan">Create a study plan</Link>
-                  </Button>
-                  {" "}to get organized
-                </p>
+                  </motion.div>
+                ))}
               </div>
-            )}
+            </div>
+
           </div>
-        </CardContent>
-      </Card>
+
+          {/* Right Column - Sidebar */}
+          <div className="space-y-6">
+
+            {/* Level Progress */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              className="bg-white rounded-2xl p-6 border border-gray-200"
+            >
+              <div className="flex items-center justify-between mb-4">
+                <div>
+                  <div className="text-sm text-gray-500 mb-1">Your Level</div>
+                  <div className="text-3xl font-bold bg-gradient-to-r from-primary-600 to-secondary-600 bg-clip-text text-transparent">
+                    Level {level}
+                  </div>
+                </div>
+                <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-primary-500 to-secondary-600 flex items-center justify-center text-white text-2xl font-bold shadow-lg">
+                  {level}
+                </div>
+              </div>
+              <div className="space-y-2">
+                <div className="flex items-center justify-between text-sm">
+                  <span className="text-gray-600">{xp.toLocaleString()} / {nextLevelXP.toLocaleString()} XP</span>
+                  <span className="font-semibold text-gray-900">{Math.round(xpProgress)}%</span>
+                </div>
+                <div className="h-3 bg-gray-100 rounded-full overflow-hidden">
+                  <motion.div
+                    initial={{ width: 0 }}
+                    animate={{ width: `${xpProgress}%` }}
+                    transition={{ duration: 1, delay: 0.3 }}
+                    className="h-full bg-gradient-to-r from-primary-500 to-secondary-600 rounded-full"
+                  />
+                </div>
+              </div>
+            </motion.div>
+
+            {/* Today's Schedule */}
+            <div className="bg-white rounded-2xl p-6 border border-gray-200">
+              <div className="flex items-center gap-2 mb-4">
+                <Calendar className="w-5 h-5 text-primary-600" />
+                <h3 className="font-semibold">Today's Schedule</h3>
+              </div>
+
+              <div className="space-y-3">
+                {(upcomingTasks || [
+                  { id: '1', time: '10:00 AM', task: 'Complete Chapter 2', color: 'orange' },
+                  { id: '2', time: '02:00 PM', task: 'Take Practice Quiz', color: 'purple' },
+                  { id: '3', time: '05:00 PM', task: 'Review Notes', color: 'blue' },
+                ]).slice(0, 3).map((item, index) => (
+                  <motion.div
+                    key={item.id}
+                    initial={{ opacity: 0, x: 20 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    transition={{ delay: index * 0.1 }}
+                    className="flex items-start gap-3 p-3 bg-gray-50 rounded-xl hover:bg-gray-100 transition cursor-pointer"
+                  >
+                    <div className={`w-1 h-full bg-${item.color || 'primary'}-500 rounded-full flex-shrink-0 mt-1`} />
+                    <div className="flex-1 min-w-0">
+                      <div className="text-sm font-medium truncate">{item.task || item.title}</div>
+                      <div className="text-xs text-gray-500">{item.time || item.duration}</div>
+                    </div>
+                  </motion.div>
+                ))}
+              </div>
+            </div>
+
+            {/* Leaderboard */}
+            <div className="bg-white rounded-2xl p-6 border border-gray-200">
+              <div className="flex items-center gap-2 mb-4">
+                <Award className="w-5 h-5 text-yellow-600" />
+                <h3 className="font-semibold">Top Performers</h3>
+              </div>
+
+              <div className="space-y-3">
+                {[
+                  { rank: 1, name: 'Rahul Kumar', xp: 3245, avatar: '👨‍🎓' },
+                  { rank: 2, name: 'Priya Singh', xp: 3190, avatar: '👩‍🎓' },
+                  { rank: 3, name: 'You', xp: 2450, avatar: '🎯', highlight: true },
+                ].map((user) => (
+                  <div
+                    key={user.rank}
+                    className={`flex items-center gap-3 p-3 rounded-xl ${
+                      user.highlight ? 'bg-gradient-to-r from-primary-50 to-secondary-50 border-2 border-primary-200' : 'bg-gray-50'
+                    }`}
+                  >
+                    <div className="text-xl font-bold text-gray-400">#{user.rank}</div>
+                    <div className="text-2xl">{user.avatar}</div>
+                    <div className="flex-1 min-w-0">
+                      <div className="font-medium text-sm truncate">{user.name}</div>
+                      <div className="text-xs text-gray-500">{user.xp.toLocaleString()} XP</div>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            {/* Motivational Quote */}
+            <motion.div
+              initial={{ opacity: 0, scale: 0.95 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ delay: 0.5 }}
+              className="bg-gradient-to-br from-purple-500 to-pink-500 rounded-2xl p-6 text-white"
+            >
+              <div className="text-3xl mb-3">💪</div>
+              <div className="text-sm font-medium mb-2">Quote of the Day</div>
+              <div className="text-base sm:text-lg font-semibold leading-relaxed">
+                "Success is the sum of small efforts repeated day in and day out."
+              </div>
+            </motion.div>
+
+          </div>
+
+        </div>
+
+      </div>
     </div>
   );
 }

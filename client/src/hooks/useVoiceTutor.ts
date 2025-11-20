@@ -395,20 +395,18 @@ export function useVoiceTutor({
         }
 
         case 'TTS_START':
-          setState(prev => ({ ...prev, isSpeaking: true }));
-          onTTSStart?.();
-          
           // 🔥 CRITICAL FIX: Stop currently playing audio source to prevent overlap
           if (currentAudioSourceRef.current) {
             try {
               currentAudioSourceRef.current.stop();
               currentAudioSourceRef.current.disconnect();
               currentAudioSourceRef.current = null;
+              console.log('[TTS START] ✅ Stopped previous audio source');
             } catch (e) {
               // Source may have already ended, ignore error
             }
           }
-          
+
           // 🔥 CRITICAL: Fully reset sequence tracking AND audio queue for new TTS session
           // This handles fallback from realtime to legacy correctly
           nextExpectedSequenceRef.current = 0;
@@ -416,6 +414,13 @@ export function useVoiceTutor({
           skippedSequencesRef.current.clear();
           audioQueueRef.current = []; // Clear pending audio to prevent mixing old/new
           isPlayingRef.current = false; // Reset playback state
+
+          // 🔥 NEW: Clear Smart TTS Queue to prevent duplicate playback
+          smartTTSQueueRef.current.clear();
+          console.log('[TTS START] 🧹 Cleared all audio queues and reset state');
+
+          setState(prev => ({ ...prev, isSpeaking: true }));
+          onTTSStart?.();
           break;
 
         case 'TTS_END': {

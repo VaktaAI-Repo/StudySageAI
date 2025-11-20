@@ -1,12 +1,16 @@
-import { Loader2, Brain, FileText, Video, Globe, Sparkles } from "lucide-react";
-import { motion } from "framer-motion";
+import { motion } from 'framer-motion';
+import { useEffect, useState } from 'react';
+import { Loader2, Brain, FileText, Video, Globe, Sparkles, Upload, Search } from 'lucide-react';
 
-export type LoadingContext = 
-  | "doc_upload" 
-  | "youtube_upload" 
-  | "web_upload" 
-  | "ai_thinking" 
-  | "processing" 
+export type LoadingContext =
+  | "initial"
+  | "upload"
+  | "processing"
+  | "quiz"
+  | "ai-thinking"
+  | "doc_upload"
+  | "youtube_upload"
+  | "web_upload"
   | "quiz_generation"
   | "note_generation"
   | "general";
@@ -17,172 +21,290 @@ interface LoadingScreenProps {
   fullScreen?: boolean;
 }
 
-const loadingMessages: Record<LoadingContext, { icon: React.ComponentType<any>; text: string; subtext: string }> = {
-  doc_upload: {
-    icon: FileText,
-    text: "AI ke dimag me document daal raha hai...",
-    subtext: "Har page ko samajh raha hai ✨"
-  },
-  youtube_upload: {
-    icon: Video,
-    text: "Video transcript extract kar raha hai...",
-    subtext: "Har second ko text me convert kar raha hai 🎬"
-  },
-  web_upload: {
-    icon: Globe,
-    text: "Web page content analyze kar raha hai...",
-    subtext: "Saari important information nikal raha hai 🌐"
-  },
-  ai_thinking: {
-    icon: Brain,
-    text: "AI soch raha hai...",
-    subtext: "Best response tayyar kar raha hai 🧠"
-  },
-  quiz_generation: {
+interface LoadingContent {
+  title: string;
+  subtitle: string;
+  emoji: string;
+  tips: string[];
+  icon: React.ComponentType<any>;
+}
+
+const loadingContent: Record<LoadingContext, LoadingContent> = {
+  initial: {
+    title: 'VaktaAI ko ready kar rahe hain...',
+    subtitle: 'Bas kuch hi seconds',
+    emoji: '🚀',
     icon: Sparkles,
-    text: "Quiz questions bana raha hai...",
-    subtext: "Interesting questions generate ho rahe hain 📝"
+    tips: [
+      '💡 Pro tip: Use keyboard shortcuts for faster navigation',
+      '📚 Did you know? You can chat with your PDFs in Hinglish',
+      '🎯 Set daily goals to stay consistent',
+      '⚡ AI Tutor is available 24/7 for all your doubts',
+      '🔥 Maintain your streak to earn bonus XP',
+      '📊 Track your progress with detailed analytics',
+    ]
   },
-  note_generation: {
-    icon: Sparkles,
-    text: "Smart notes bana raha hai...",
-    subtext: "Key points organize kar raha hai 📚"
+  upload: {
+    title: 'Document upload ho raha hai...',
+    subtitle: 'Please wait, processing your file',
+    emoji: '📄',
+    icon: Upload,
+    tips: [
+      '📑 Supported formats: PDF, DOCX, PPTX',
+      '🔍 AI automatically creates smart summaries',
+      '💬 You can chat with your uploaded documents',
+      '📊 Generate quizzes from any document instantly',
+      '🎯 AI extracts key concepts and formulas',
+      '📚 Your documents are securely stored',
+    ]
   },
   processing: {
-    icon: Loader2,
-    text: "Data process ho raha hai...",
-    subtext: "Thoda wait karo, almost ready hai ⚙️"
+    title: 'AI document ko analyze kar raha hai...',
+    subtitle: 'Creating searchable database',
+    emoji: '🔄',
+    icon: Search,
+    tips: [
+      '🤖 AI is reading every page carefully',
+      '🔗 Creating connections between concepts',
+      '🎯 Identifying key topics and formulas',
+      '📝 Preparing smart suggestions for you',
+      '🧠 Understanding document structure',
+      '✨ Building semantic search index',
+    ]
+  },
+  quiz: {
+    title: 'Quiz generate ho raha hai...',
+    subtitle: 'AI is creating personalized questions',
+    emoji: '🎯',
+    icon: Sparkles,
+    tips: [
+      '❓ Questions match your learning level',
+      '📊 Get instant feedback with explanations',
+      '🏆 Earn XP and badges for completing quizzes',
+      '📈 Track your progress over time',
+      '🎓 AI adapts difficulty based on performance',
+      '💪 Practice makes perfect!',
+    ]
+  },
+  'ai-thinking': {
+    title: 'AI soch raha hai...',
+    subtitle: 'Analyzing your question',
+    emoji: '🧠',
+    icon: Brain,
+    tips: [
+      '🤔 AI is searching through your documents',
+      '🔍 Finding the most relevant information',
+      '💡 Preparing a detailed explanation',
+      '📚 Including citations and page numbers',
+      '✨ Crafting natural Hinglish response',
+      '🎯 Ensuring accuracy and clarity',
+    ]
+  },
+  doc_upload: {
+    title: 'AI ke dimag me document daal raha hai...',
+    subtitle: 'Har page ko samajh raha hai ✨',
+    emoji: '📄',
+    icon: FileText,
+    tips: [
+      '📖 Reading text from every page',
+      '🖼️ Processing images and diagrams',
+      '📊 Extracting tables and charts',
+      '🔗 Creating chapter links',
+      '🎯 Identifying important topics',
+      '✅ Almost done, hang tight!',
+    ]
+  },
+  youtube_upload: {
+    title: 'Video transcript extract kar raha hai...',
+    subtitle: 'Har second ko text me convert kar raha hai 🎬',
+    emoji: '🎥',
+    icon: Video,
+    tips: [
+      '🎤 Extracting audio from video',
+      '📝 Converting speech to text',
+      '⏱️ Adding timestamps to transcript',
+      '🎯 Identifying key moments',
+      '📚 Creating searchable content',
+      '✨ Preparing for AI analysis',
+    ]
+  },
+  web_upload: {
+    title: 'Web page content analyze kar raha hai...',
+    subtitle: 'Saari important information nikal raha hai 🌐',
+    emoji: '🌐',
+    icon: Globe,
+    tips: [
+      '🔍 Fetching web page content',
+      '📰 Extracting main article text',
+      '🖼️ Processing images and media',
+      '🔗 Following important links',
+      '✨ Cleaning and formatting content',
+      '📚 Ready for your questions',
+    ]
+  },
+  quiz_generation: {
+    title: 'Quiz questions bana raha hai...',
+    subtitle: 'Interesting questions generate ho rahe hain 📝',
+    emoji: '🎯',
+    icon: Sparkles,
+    tips: [
+      '❓ Creating multiple choice questions',
+      '🎯 Matching difficulty to your level',
+      '📊 Balancing question types',
+      '💡 Adding helpful explanations',
+      '🏆 Setting up scoring system',
+      '✅ Final checks in progress',
+    ]
+  },
+  note_generation: {
+    title: 'Smart notes bana raha hai...',
+    subtitle: 'Key points organize kar raha hai 📚',
+    emoji: '📝',
+    icon: Sparkles,
+    tips: [
+      '🎯 Identifying main concepts',
+      '📊 Organizing into sections',
+      '💡 Highlighting key points',
+      '🔗 Adding cross-references',
+      '✨ Formatting for readability',
+      '📚 Almost ready to study!',
+    ]
   },
   general: {
+    title: 'Loading...',
+    subtitle: 'Please wait',
+    emoji: '⏳',
     icon: Loader2,
-    text: "Loading...",
-    subtext: "Please wait"
+    tips: [
+      '⚡ Optimizing your experience',
+      '🎯 Preparing your content',
+      '✨ Almost there...',
+    ]
   }
 };
 
-export default function LoadingScreen({ 
-  context = "general", 
+export default function LoadingScreen({
+  context = 'general',
   message,
-  fullScreen = true 
+  fullScreen = true
 }: LoadingScreenProps) {
-  const config = loadingMessages[context];
-  const Icon = config.icon;
+  const [tip, setTip] = useState('');
+  const [progress, setProgress] = useState(0);
+  const content = loadingContent[context];
+  const Icon = content.icon;
+
+  useEffect(() => {
+    // Set initial tip
+    setTip(content.tips[0]);
+
+    // Rotate tips every 3 seconds
+    const tipInterval = setInterval(() => {
+      const randomTip = content.tips[Math.floor(Math.random() * content.tips.length)];
+      setTip(randomTip);
+    }, 3000);
+
+    // Simulate progress (stops at 90% to avoid looking stuck at 100%)
+    const progressInterval = setInterval(() => {
+      setProgress(prev => {
+        if (prev >= 90) return prev;
+        return prev + Math.random() * 10;
+      });
+    }, 200);
+
+    return () => {
+      clearInterval(tipInterval);
+      clearInterval(progressInterval);
+    };
+  }, [content.tips]);
 
   const containerClass = fullScreen
-    ? "fixed inset-0 z-[9999] flex items-center justify-center bg-gradient-to-br from-indigo-500/20 via-purple-500/20 to-pink-500/20 backdrop-blur-lg"
+    ? "fixed inset-0 z-[9999] flex items-center justify-center bg-gradient-to-br from-orange-50 via-white to-purple-50"
     : "flex items-center justify-center py-12";
-
-  // Context-specific animations
-  const getIconAnimation = () => {
-    switch (context) {
-      case "ai_thinking":
-        return { 
-          rotate: [0, 360],
-          scale: [1, 1.1, 1]
-        };
-      case "doc_upload":
-      case "youtube_upload":
-      case "web_upload":
-        return {
-          y: [0, -10, 0],
-          scale: [1, 1.1, 1]
-        };
-      case "quiz_generation":
-      case "note_generation":
-        return {
-          scale: [1, 1.2, 1],
-          rotate: [0, 5, -5, 0]
-        };
-      default:
-        return {
-          scale: [1, 1.1, 1]
-        };
-    }
-  };
-
-  const getIconTransition = () => {
-    switch (context) {
-      case "ai_thinking":
-        return {
-          rotate: { duration: 3, repeat: Infinity, ease: "easeInOut" },
-          scale: { duration: 2, repeat: Infinity, ease: "easeInOut" }
-        };
-      default:
-        return {
-          duration: 1.5,
-          repeat: Infinity,
-          ease: "easeInOut"
-        };
-    }
-  };
 
   return (
     <div className={containerClass} data-testid="loading-screen">
-      <motion.div
-        initial={{ opacity: 0, scale: 0.95, y: 20 }}
-        animate={{ opacity: 1, scale: 1, y: 0 }}
-        className="relative p-8 max-w-md w-full mx-4 text-center rounded-2xl bg-white/95 dark:bg-slate-900/95 backdrop-blur-xl border border-slate-200/50 dark:border-slate-700/50 shadow-2xl"
-      >
-        {/* Gradient Glow Effect */}
-        <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-indigo-500/10 via-purple-500/10 to-pink-500/10 animate-pulse-subtle" />
-        
-        {/* Content */}
-        <div className="relative z-10">
-          {/* Animated Icon with Enhanced Effects */}
-          <motion.div
-            animate={getIconAnimation()}
-            transition={getIconTransition()}
-            className="inline-flex items-center justify-center w-20 h-20 rounded-2xl bg-gradient-to-br from-indigo-500 to-purple-600 mb-6 shadow-lg"
-          >
-            <Icon className="w-10 h-10 text-white" />
-          </motion.div>
+      <div className="max-w-md w-full px-8">
 
-          {/* Main Message with Gradient Text */}
-          <h3 className="text-xl font-semibold mb-2 bg-gradient-to-r from-indigo-600 to-purple-600 dark:from-indigo-400 dark:to-purple-400 bg-clip-text text-transparent">
-            {message || config.text}
-          </h3>
+        {/* Animated Emoji */}
+        <motion.div
+          animate={{
+            scale: [1, 1.2, 1],
+            rotate: [0, 10, -10, 0],
+          }}
+          transition={{
+            duration: 2,
+            repeat: Infinity,
+            ease: "easeInOut"
+          }}
+          className="text-8xl text-center mb-8"
+        >
+          {content.emoji}
+        </motion.div>
 
-          {/* Subtext */}
-          <p className="text-sm text-muted-foreground mb-6">
-            {config.subtext}
-          </p>
+        {/* Title */}
+        <motion.h2
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          className="text-2xl font-display font-bold text-center mb-2 bg-gradient-to-r from-primary-600 to-secondary-600 bg-clip-text text-transparent"
+        >
+          {message || content.title}
+        </motion.h2>
 
-          {/* Modern Animated Progress Bar */}
-          <div className="relative h-1.5 bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden mb-4">
+        <motion.p
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: 0.1 }}
+          className="text-center text-gray-600 mb-8"
+        >
+          {content.subtitle}
+        </motion.p>
+
+        {/* Progress Bar */}
+        <div className="mb-8">
+          <div className="h-2 bg-gray-200 rounded-full overflow-hidden">
             <motion.div
-              className="absolute inset-y-0 left-0 bg-gradient-to-r from-indigo-500 to-purple-600 rounded-full"
+              className="h-full bg-gradient-to-r from-primary-500 to-secondary-600 rounded-full"
+              initial={{ width: 0 }}
+              animate={{ width: `${progress}%` }}
+              transition={{ duration: 0.3 }}
+            />
+          </div>
+          <div className="text-center text-sm text-gray-500 mt-2">
+            {Math.round(progress)}% complete
+          </div>
+        </div>
+
+        {/* Rotating Tips */}
+        <motion.div
+          key={tip}
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          exit={{ opacity: 0, y: -10 }}
+          className="bg-white rounded-2xl p-4 border border-gray-200 text-center shadow-sm"
+        >
+          <p className="text-sm text-gray-700">{tip}</p>
+        </motion.div>
+
+        {/* Animated Dots */}
+        <div className="flex justify-center gap-2 mt-8">
+          {[0, 1, 2].map((i) => (
+            <motion.div
+              key={i}
+              className="w-2 h-2 bg-gradient-to-r from-primary-500 to-secondary-600 rounded-full"
               animate={{
-                x: ["-100%", "100%"]
+                scale: [1, 1.5, 1],
+                opacity: [0.5, 1, 0.5],
               }}
               transition={{
                 duration: 1.5,
                 repeat: Infinity,
-                ease: "easeInOut"
+                delay: i * 0.2,
               }}
-              style={{ width: "50%" }}
             />
-          </div>
-
-          {/* Animated Progress Dots */}
-          <div className="flex items-center justify-center gap-2">
-            {[0, 1, 2].map((i) => (
-              <motion.div
-                key={i}
-                animate={{
-                  scale: [1, 1.5, 1],
-                  opacity: [0.4, 1, 0.4]
-                }}
-                transition={{
-                  duration: 1.5,
-                  repeat: Infinity,
-                  delay: i * 0.2
-                }}
-                className="w-2 h-2 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600"
-              />
-            ))}
-          </div>
+          ))}
         </div>
-      </motion.div>
+
+      </div>
     </div>
   );
 }

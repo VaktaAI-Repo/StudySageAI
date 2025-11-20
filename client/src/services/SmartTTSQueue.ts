@@ -240,6 +240,10 @@ export class SmartTTSQueue {
     const audioUrl = URL.createObjectURL(audioBlob);
     const audio = new Audio(audioUrl);
 
+    // 🔥 FIX: Add a small delay before sending to Unity to prevent audio glitches
+    // This allows Unity audio system to stabilize
+    await new Promise(resolve => setTimeout(resolve, 50));
+
     // Send to Unity avatar with phonemes
     this.avatarRef.current?.sendAudioWithPhonemesToAvatar(
       chunk.audio,
@@ -250,7 +254,7 @@ export class SmartTTSQueue {
     // 🎵 Wait for ACTUAL audio playback to complete (not estimated duration!)
     await new Promise<void>((resolve) => {
       let timeoutId: NodeJS.Timeout | undefined;
-      
+
       // Cleanup function
       const cleanup = () => {
         if (timeoutId) clearTimeout(timeoutId);

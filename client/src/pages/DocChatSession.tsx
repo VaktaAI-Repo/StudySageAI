@@ -343,37 +343,85 @@ export default function DocChatSession() {
                     style={{ minHeight: '100%' }}
                   />
                 </div>
-              ) : currentDoc.sourceType === 'youtube' && currentDoc.metadata?.videoId ? (
+              ) : currentDoc.sourceType === 'youtube' ? (
                 <div className="w-full h-full overflow-y-auto bg-muted/30">
                   {/* YouTube Video */}
-                  <div className="bg-black p-8 flex items-center justify-center">
-                    <div className="w-full max-w-4xl aspect-video">
-                      <iframe
-                        src={`https://www.youtube.com/embed/${currentDoc.metadata.videoId}`}
-                        className="w-full h-full border-0 rounded-lg shadow-2xl"
-                        title={currentDoc.title}
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                        allowFullScreen
-                      />
-                    </div>
-                  </div>
-                  
+                  {(() => {
+                    // Extract video ID from metadata or source URL
+                    let videoId = currentDoc.metadata?.videoId;
+
+                    if (!videoId && currentDoc.sourceUrl) {
+                      // Try to extract from URL as fallback
+                      const urlPatterns = [
+                        /(?:youtube\.com\/(?:watch\?v=|embed\/|v\/|shorts\/|live\/)|youtu\.be\/)([a-zA-Z0-9_-]{11})/,
+                        /^([a-zA-Z0-9_-]{11})$/
+                      ];
+
+                      for (const pattern of urlPatterns) {
+                        const match = currentDoc.sourceUrl.match(pattern);
+                        if (match && match[1]) {
+                          videoId = match[1];
+                          break;
+                        }
+                      }
+                    }
+
+                    return videoId ? (
+                      <div className="bg-black p-8 flex items-center justify-center">
+                        <div className="w-full max-w-4xl aspect-video">
+                          <iframe
+                            src={`https://www.youtube.com/embed/${videoId}?enablejsapi=1&origin=${window.location.origin}&rel=0`}
+                            className="w-full h-full border-0 rounded-lg shadow-2xl"
+                            title={currentDoc.title}
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowFullScreen
+                            referrerPolicy="strict-origin-when-cross-origin"
+                          />
+                        </div>
+                      </div>
+                    ) : (
+                      <div className="bg-black p-8 flex items-center justify-center">
+                        <div className="text-center text-white">
+                          <Youtube className="w-16 h-16 mx-auto mb-4 opacity-50" />
+                          <p className="text-sm">Video preview not available</p>
+                          {currentDoc.sourceUrl && (
+                            <a
+                              href={currentDoc.sourceUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="text-blue-400 hover:underline text-xs mt-2 inline-block"
+                            >
+                              Watch on YouTube
+                            </a>
+                          )}
+                        </div>
+                      </div>
+                    );
+                  })()}
+
                   {/* Transcript Section */}
-                  {currentDoc.metadata?.transcriptSegments && (
+                  {currentDoc.metadata?.transcriptSegments && currentDoc.metadata.transcriptSegments.length > 0 && (
                     <div className="p-6 bg-card/50 backdrop-blur-sm">
                       <h4 className="text-sm font-semibold mb-4 flex items-center gap-2 text-muted-foreground">
                         <FileText className="w-4 h-4" />
                         Video Transcript
                       </h4>
                       <div className="space-y-3 text-sm max-h-96 overflow-y-auto pr-2">
-                        {currentDoc.metadata.transcriptSegments.map((segment: any, idx: number) => (
-                          <div key={idx} className="flex gap-3 hover:bg-muted/50 p-2 rounded-lg transition-colors">
-                            <span className="text-xs text-muted-foreground font-mono shrink-0 mt-0.5">
-                              {Math.floor(segment.startTime / 60)}:{(segment.startTime % 60).toString().padStart(2, '0')}
-                            </span>
-                            <p className="text-foreground/90 leading-relaxed">{segment.text}</p>
-                          </div>
-                        ))}
+                        {currentDoc.metadata.transcriptSegments.map((segment: any, idx: number) => {
+                          // Handle both seconds and milliseconds
+                          const timeInSeconds = segment.startTime || 0;
+                          const minutes = Math.floor(timeInSeconds / 60);
+                          const seconds = Math.floor(timeInSeconds % 60);
+
+                          return (
+                            <div key={idx} className="flex gap-3 hover:bg-muted/50 p-2 rounded-lg transition-colors">
+                              <span className="text-xs text-muted-foreground font-mono shrink-0 mt-0.5">
+                                {minutes}:{seconds.toString().padStart(2, '0')}
+                              </span>
+                              <p className="text-foreground/90 leading-relaxed">{segment.text}</p>
+                            </div>
+                          );
+                        })}
                       </div>
                     </div>
                   )}
